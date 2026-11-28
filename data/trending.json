@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-11-28T06:35:13.412Z",
+  "fetchedAt": "2026-11-28T19:36:48.494Z",
   "repos": [
     {
       "repo": "nexu-io/opengame",
       "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "stars": "2.5k",
+      "stars": "2.9k",
       "lang": "TypeScript",
       "license": "Apache-2.0",
-      "trend": "+2.5k total",
+      "trend": "+2.9k total",
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -19,10 +19,10 @@
     {
       "repo": "alesha-pro/llm.asm",
       "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": "2.3k",
+      "stars": "2.8k",
       "lang": "Assembly",
       "license": "MIT",
-      "trend": "+2.3k total",
+      "trend": "+2.8k total",
       "tags": [
         "assembly",
         "avx2",
@@ -34,10 +34,10 @@
     {
       "repo": "qianyiai/KuroCat",
       "desc": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
-      "stars": "1.8k",
+      "stars": "1.9k",
       "lang": "TypeScript",
       "license": "MIT",
-      "trend": "+1.8k total",
+      "trend": "+1.9k total",
       "tags": [
         "3d",
         "ai-companion",
@@ -49,10 +49,10 @@
     {
       "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
       "desc": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-      "stars": "852",
+      "stars": "1.1k",
       "lang": "C++",
       "license": "MIT",
-      "trend": "+852 total",
+      "trend": "+1.1k total",
       "tags": [
         "amd",
         "artificial-intelligence",
@@ -64,10 +64,10 @@
     {
       "repo": "erkamyaman/safe-anything",
       "desc": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "stars": "840",
+      "stars": "850",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+840 total",
+      "trend": "+850 total",
       "tags": [
         "ai-agents",
         "claude-code",
@@ -79,10 +79,10 @@
     {
       "repo": "w01fb0ss/PiBot",
       "desc": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
-      "stars": "685",
+      "stars": "711",
       "lang": "TypeScript",
       "license": "Apache-2.0",
-      "trend": "+685 total",
+      "trend": "+711 total",
       "tags": [
         "agent",
         "ai-agent",
@@ -94,10 +94,10 @@
     {
       "repo": "Developing-Gamer/agent-sim",
       "desc": "iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
-      "stars": "631",
+      "stars": "635",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+631 total",
+      "trend": "+635 total",
       "tags": [
         "ai-agents",
         "claude-code",
@@ -107,79 +107,61 @@
       ]
     },
     {
-      "repo": "youssefco1999-hash/aiseesoft-launch-pro",
-      "desc": "Aiseesoft Launch Pro: Desktop Utility for Aiseesoft Unlocker Operations",
-      "stars": "338",
-      "lang": "HTML",
-      "license": "Other",
-      "trend": "+338 total",
+      "repo": "sol1560/Captae",
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "stars": "567",
+      "lang": "Rust",
+      "license": "AGPL-3.0",
+      "trend": "+567 total",
       "tags": [
-        "aiseesoft-fonelab-for-ios",
-        "aiseesoft-fonelab-for-whatsapp-recovery",
-        "automation",
-        "desktop",
-        "detector-de-silencio-en-radioboss"
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust"
       ]
     },
     {
-      "repo": "praseesh369/youtube-ai-video-editing-system",
-      "desc": "Storyboard, capture, and animate: an AI editing workflow for YouTube",
-      "stars": "338",
-      "lang": "HTML",
-      "license": "MIT",
-      "trend": "+338 total",
+      "repo": "clipy-recorder/clipy",
+      "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "stars": "544",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "trend": "+544 total",
       "tags": [
+        "agent-readable",
         "ai-agents",
-        "ai-video-editing",
-        "animation",
-        "claude-design",
-        "design"
+        "arec",
+        "claude-code",
+        "codex"
       ]
     },
     {
-      "repo": "lebrowndnasty-hash/ai-app-builder",
-      "desc": "AI App Builder: Prompt to Full-Stack Next.js Apps with Hosting, Database, Auth, and Multitenancy",
-      "stars": "336",
-      "lang": "HTML",
-      "license": "Other",
-      "trend": "+336 total",
-      "tags": [
-        "ai-app-builder",
-        "ai-code-generation",
-        "ai-web-app-builder",
-        "ai-web-builder",
-        "app-builder"
-      ]
+      "repo": "open-goat/pequalnp-proofs",
+      "desc": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
+      "stars": "306",
+      "lang": "Lean",
+      "license": "Apache-2.0",
+      "trend": "+306 total",
+      "tags": []
     },
     {
-      "repo": "ali7080/adobe-air-sdk",
-      "desc": "Adobe AIR SDK: Cross-Platform Desktop App Development with AJAX, HTML, and Flash",
-      "stars": "336",
+      "repo": "MoritzPindorek/Five-Laws-of-AI-Agents",
+      "desc": "Independent philosophical research on the Five Laws of AI Agents, delegated authority, non-entitlement and corrigibility. Zenodo DOI: 10.5281/zenodo.24417028",
+      "stars": "305",
       "lang": "HTML",
-      "license": "Other",
-      "trend": "+336 total",
-      "tags": [
-        "adobe-air-installer",
-        "adobe-air-setup",
-        "adobe-air-windows",
-        "ajax",
-        "download-adobe-air"
-      ]
+      "license": "Apache-2.0",
+      "trend": "+305 total",
+      "tags": []
     },
     {
-      "repo": "rafiiiakmall-cpu/aida-64-extreme",
-      "desc": "Aida 64 Extreme: Desktop Hardware Diagnostics and System Profiling Suite",
-      "stars": "336",
-      "lang": "HTML",
-      "license": "Other",
-      "trend": "+336 total",
-      "tags": [
-        "aida64",
-        "aida64-extreme-compatibility-check",
-        "aida64-extreme-detailed-reporting",
-        "aida64-extreme-hardware-diagnostics",
-        "aida64-extreme-setup"
-      ]
+      "repo": "jaredfreellm/FREELLM_INSTALL",
+      "desc": "One OpenAI-compatible endpoint for many free LLM tiers. Add your own provider keys, and the router picks a healthy model for each request, fails over when one is rate-limited, and tracks usage per key so you stay under every quota. Self-hosted, keys encrypted at rest. For personal experimentation.",
+      "stars": "254",
+      "lang": "Other",
+      "license": "MIT",
+      "trend": "+254 total",
+      "tags": []
     }
   ]
 }

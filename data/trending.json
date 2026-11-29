@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-11-29T05:55:31.193Z",
+  "fetchedAt": "2026-11-29T19:59:25.940Z",
   "repos": [
     {
       "repo": "alesha-pro/llm.asm",
       "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": "3.2k",
+      "stars": "3.6k",
       "lang": "Assembly",
       "license": "MIT",
-      "trend": "+3.2k total",
+      "trend": "+3.6k total",
       "tags": [
         "assembly",
         "avx2",
@@ -19,16 +19,31 @@
     {
       "repo": "nexu-io/opengame",
       "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "stars": "3.1k",
+      "stars": "3.5k",
       "lang": "TypeScript",
       "license": "Apache-2.0",
-      "trend": "+3.1k total",
+      "trend": "+3.5k total",
       "tags": [
         "agent-skills",
         "ai-agents",
         "ai-game-generator",
         "claude-code",
         "codex"
+      ]
+    },
+    {
+      "repo": "sol1560/Captae",
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "stars": "1.1k",
+      "lang": "Rust",
+      "license": "AGPL-3.0",
+      "trend": "+1.1k total",
+      "tags": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust"
       ]
     },
     {
@@ -47,42 +62,12 @@
       ]
     },
     {
-      "repo": "erkamyaman/safe-anything",
-      "desc": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "stars": "858",
-      "lang": "Rust",
-      "license": "MIT",
-      "trend": "+858 total",
-      "tags": [
-        "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "cli",
-        "codex"
-      ]
-    },
-    {
-      "repo": "sol1560/Captae",
-      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": "805",
-      "lang": "Rust",
-      "license": "AGPL-3.0",
-      "trend": "+805 total",
-      "tags": [
-        "browser-extension",
-        "downloader",
-        "mcp",
-        "media-library",
-        "rust"
-      ]
-    },
-    {
       "repo": "clipy-recorder/clipy",
       "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-      "stars": "606",
+      "stars": "1.1k",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+606 total",
+      "trend": "+1.1k total",
       "tags": [
         "agent-readable",
         "ai-agents",
@@ -92,36 +77,27 @@
       ]
     },
     {
-      "repo": "open-goat/pequalnp-proofs",
-      "desc": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
-      "stars": "316",
-      "lang": "Lean",
-      "license": "Apache-2.0",
-      "trend": "+316 total",
-      "tags": []
-    },
-    {
-      "repo": "Root0ne/gguf-radar",
-      "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "stars": "286",
-      "lang": "Python",
+      "repo": "erkamyaman/safe-anything",
+      "desc": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "stars": "868",
+      "lang": "Rust",
       "license": "MIT",
-      "trend": "+286 total",
+      "trend": "+868 total",
       "tags": [
-        "cdr",
-        "chat-template",
-        "gguf",
-        "huggingface",
-        "llm-security"
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "cli",
+        "codex"
       ]
     },
     {
       "repo": "xuliang2024/video-watermark-remover",
       "desc": "AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing. | 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海",
-      "stars": "274",
+      "stars": "392",
       "lang": "TypeScript",
       "license": "Apache-2.0",
-      "trend": "+274 total",
+      "trend": "+392 total",
       "tags": [
         "ai-watermark-remover",
         "hardsub",
@@ -131,12 +107,36 @@
       ]
     },
     {
-      "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-      "stars": "258",
+      "repo": "Root0ne/gguf-radar",
+      "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "stars": "389",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+258 total",
+      "trend": "+389 total",
+      "tags": [
+        "cdr",
+        "chat-template",
+        "gguf",
+        "huggingface",
+        "llm-security"
+      ]
+    },
+    {
+      "repo": "open-goat/pequalnp-proofs",
+      "desc": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
+      "stars": "341",
+      "lang": "Lean",
+      "license": "Apache-2.0",
+      "trend": "+341 total",
+      "tags": []
+    },
+    {
+      "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "stars": "285",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+285 total",
       "tags": [
         "biosignals",
         "electrophysiology",
@@ -146,21 +146,27 @@
       ]
     },
     {
-      "repo": "jaredfreellm/FREELLM_INSTALL",
-      "desc": "One OpenAI-compatible endpoint for many free LLM tiers. Add your own provider keys, and the router picks a healthy model for each request, fails over when one is rate-limited, and tracks usage per key so you stay under every quota. Self-hosted, keys encrypted at rest. For personal experimentation.",
-      "stars": "254",
+      "repo": "vanh83ec-sys/aigc-paper-rewrite",
+      "desc": "💥💥💥论文AIGC检测、降AIGC率、降ai率、降低ai检测率、降知网ai、降维普ai、降格子达ai、去ai率、语义降重与论文润色工具站。降知网AI/维普AI/格子达AI，降低知网、维普、格子达平台的AIGC检测率；去ai味儿、免费查ai率。",
+      "stars": "270",
       "lang": "Other",
-      "license": "MIT",
-      "trend": "+254 total",
-      "tags": []
+      "license": "Other",
+      "trend": "+270 total",
+      "tags": [
+        "2026-2027",
+        "aigc",
+        "aigc-detection",
+        "aigc-drop",
+        "aigc-reduce"
+      ]
     },
     {
       "repo": "AI-FanGe/A-MicroRobot-that-can-Rollerskate",
       "desc": "A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！",
-      "stars": "245",
+      "stars": "261",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+245 total",
+      "trend": "+261 total",
       "tags": []
     }
   ]

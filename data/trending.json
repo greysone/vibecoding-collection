@@ -1,28 +1,13 @@
 {
-  "fetchedAt": "2026-11-28T19:36:48.494Z",
+  "fetchedAt": "2026-11-29T05:55:31.193Z",
   "repos": [
-    {
-      "repo": "nexu-io/opengame",
-      "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "stars": "2.9k",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+2.9k total",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-game-generator",
-        "claude-code",
-        "codex"
-      ]
-    },
     {
       "repo": "alesha-pro/llm.asm",
       "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": "2.8k",
+      "stars": "3.2k",
       "lang": "Assembly",
       "license": "MIT",
-      "trend": "+2.8k total",
+      "trend": "+3.2k total",
       "tags": [
         "assembly",
         "avx2",
@@ -32,18 +17,18 @@
       ]
     },
     {
-      "repo": "qianyiai/KuroCat",
-      "desc": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
-      "stars": "1.9k",
+      "repo": "nexu-io/opengame",
+      "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "stars": "3.1k",
       "lang": "TypeScript",
-      "license": "MIT",
-      "trend": "+1.9k total",
+      "license": "Apache-2.0",
+      "trend": "+3.1k total",
       "tags": [
-        "3d",
-        "ai-companion",
-        "android",
-        "bongo-cat",
-        "bongocat"
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex"
       ]
     },
     {
@@ -64,10 +49,10 @@
     {
       "repo": "erkamyaman/safe-anything",
       "desc": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "stars": "850",
+      "stars": "858",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+850 total",
+      "trend": "+858 total",
       "tags": [
         "ai-agents",
         "claude-code",
@@ -77,42 +62,12 @@
       ]
     },
     {
-      "repo": "w01fb0ss/PiBot",
-      "desc": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
-      "stars": "711",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+711 total",
-      "tags": [
-        "agent",
-        "ai-agent",
-        "ai-agents",
-        "ai-assistant",
-        "android"
-      ]
-    },
-    {
-      "repo": "Developing-Gamer/agent-sim",
-      "desc": "iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
-      "stars": "635",
-      "lang": "Rust",
-      "license": "Apache-2.0",
-      "trend": "+635 total",
-      "tags": [
-        "ai-agents",
-        "claude-code",
-        "ios",
-        "ios-simulator",
-        "linux"
-      ]
-    },
-    {
       "repo": "sol1560/Captae",
       "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": "567",
+      "stars": "805",
       "lang": "Rust",
       "license": "AGPL-3.0",
-      "trend": "+567 total",
+      "trend": "+805 total",
       "tags": [
         "browser-extension",
         "downloader",
@@ -124,10 +79,10 @@
     {
       "repo": "clipy-recorder/clipy",
       "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-      "stars": "544",
+      "stars": "606",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+544 total",
+      "trend": "+606 total",
       "tags": [
         "agent-readable",
         "ai-agents",
@@ -139,20 +94,56 @@
     {
       "repo": "open-goat/pequalnp-proofs",
       "desc": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
-      "stars": "306",
+      "stars": "316",
       "lang": "Lean",
       "license": "Apache-2.0",
-      "trend": "+306 total",
+      "trend": "+316 total",
       "tags": []
     },
     {
-      "repo": "MoritzPindorek/Five-Laws-of-AI-Agents",
-      "desc": "Independent philosophical research on the Five Laws of AI Agents, delegated authority, non-entitlement and corrigibility. Zenodo DOI: 10.5281/zenodo.24417028",
-      "stars": "305",
-      "lang": "HTML",
+      "repo": "Root0ne/gguf-radar",
+      "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "stars": "286",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+286 total",
+      "tags": [
+        "cdr",
+        "chat-template",
+        "gguf",
+        "huggingface",
+        "llm-security"
+      ]
+    },
+    {
+      "repo": "xuliang2024/video-watermark-remover",
+      "desc": "AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing. | 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海",
+      "stars": "274",
+      "lang": "TypeScript",
       "license": "Apache-2.0",
-      "trend": "+305 total",
-      "tags": []
+      "trend": "+274 total",
+      "tags": [
+        "ai-watermark-remover",
+        "hardsub",
+        "inpainting",
+        "logo-remover",
+        "remove-watermark-from-video"
+      ]
+    },
+    {
+      "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "stars": "258",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+258 total",
+      "tags": [
+        "biosignals",
+        "electrophysiology",
+        "godot",
+        "language-models",
+        "llm"
+      ]
     },
     {
       "repo": "jaredfreellm/FREELLM_INSTALL",
@@ -161,6 +152,15 @@
       "lang": "Other",
       "license": "MIT",
       "trend": "+254 total",
+      "tags": []
+    },
+    {
+      "repo": "AI-FanGe/A-MicroRobot-that-can-Rollerskate",
+      "desc": "A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！",
+      "stars": "245",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+245 total",
       "tags": []
     }
   ]

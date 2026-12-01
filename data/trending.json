@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-11-30T06:34:12.098Z",
+  "fetchedAt": "2026-12-01T01:13:35.841Z",
   "repos": [
     {
       "repo": "alesha-pro/llm.asm",
       "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": "3.8k",
-      "lang": "Python",
+      "stars": "4.2k",
+      "lang": "Assembly",
       "license": "MIT",
-      "trend": "+3.8k total",
+      "trend": "+4.2k total",
       "tags": [
         "assembly",
         "avx2",
@@ -18,11 +18,11 @@
     },
     {
       "repo": "nexu-io/opengame",
-      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "stars": "3.8k",
+      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "stars": "4.1k",
       "lang": "TypeScript",
       "license": "Apache-2.0",
-      "trend": "+3.8k total",
+      "trend": "+4.1k total",
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -32,27 +32,12 @@
       ]
     },
     {
-      "repo": "sol1560/Captae",
-      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": "1.3k",
-      "lang": "Rust",
-      "license": "AGPL-3.0",
-      "trend": "+1.3k total",
-      "tags": [
-        "browser-extension",
-        "downloader",
-        "mcp",
-        "media-library",
-        "rust"
-      ]
-    },
-    {
       "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
       "desc": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-      "stars": "1.2k",
+      "stars": "1.7k",
       "lang": "C++",
       "license": "MIT",
-      "trend": "+1.2k total",
+      "trend": "+1.7k total",
       "tags": [
         "amd",
         "artificial-intelligence",
@@ -62,27 +47,87 @@
       ]
     },
     {
+      "repo": "sol1560/Captae",
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "stars": "1.5k",
+      "lang": "Rust",
+      "license": "AGPL-3.0",
+      "trend": "+1.5k total",
+      "tags": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust"
+      ]
+    },
+    {
       "repo": "chunkbuffer/gemma-3-local-ai-win64",
-      "desc": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
-      "stars": "793",
+      "desc": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
+      "stars": "619",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+793 total",
+      "trend": "+619 total",
+      "tags": [
+        "ai",
+        "desktop",
+        "download",
+        "free",
+        "gemma"
+      ]
+    },
+    {
+      "repo": "Graysons504/liveportrait-webui",
+      "desc": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
+      "stars": "512",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+512 total",
       "tags": [
         "comfyui",
         "cuda",
-        "gemma",
-        "gemma-3",
-        "gemma-3-2026"
+        "download",
+        "fp8",
+        "liveportrait"
+      ]
+    },
+    {
+      "repo": "Root0ne/gguf-radar",
+      "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "stars": "511",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+511 total",
+      "tags": [
+        "ai-security",
+        "gguf",
+        "llm-security",
+        "malware-analysis",
+        "safetensors"
+      ]
+    },
+    {
+      "repo": "xuliang2024/video-watermark-remover",
+      "desc": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing.",
+      "stars": "502",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "trend": "+502 total",
+      "tags": [
+        "ai-watermark-remover",
+        "hardsub",
+        "inpainting",
+        "logo-remover",
+        "remove-watermark-from-video"
       ]
     },
     {
       "repo": "mays69426/oobabooga-webui",
-      "desc": "Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
-      "stars": "663",
+      "desc": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
+      "stars": "502",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+663 total",
+      "trend": "+502 total",
       "tags": [
         "comfyui",
         "llm",
@@ -94,10 +139,10 @@
     {
       "repo": "mocasus/unprompted",
       "desc": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
-      "stars": "459",
+      "stars": "464",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+459 total",
+      "trend": "+464 total",
       "tags": [
         "agent-skills",
         "anti-slop",
@@ -107,78 +152,33 @@
       ]
     },
     {
-      "repo": "Root0ne/gguf-radar",
-      "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "stars": "439",
+      "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "stars": "360",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+439 total",
+      "trend": "+360 total",
       "tags": [
-        "ai-security",
-        "gguf",
-        "llm-security",
-        "malware-analysis",
-        "safetensors"
+        "biosignals",
+        "electrophysiology",
+        "godot",
+        "language-models",
+        "llm"
       ]
     },
     {
       "repo": "elderrampart/automatic1111-local-ai",
-      "desc": "Automatic1111 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.6.1).",
-      "stars": "436",
+      "desc": "Automatic1111 Local Ai, Automatic1111 Local Ai Windows, Automatic1111 Local Ai, Automatic1111",
+      "stars": "339",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+436 total",
+      "trend": "+339 total",
       "tags": [
         "automatic1111",
         "automatic1111-2026",
         "automatic1111-installer",
         "automatic1111-local-ai",
         "automatic1111-portable"
-      ]
-    },
-    {
-      "repo": "closure5573/facefusion-fp8",
-      "desc": "FaceFusion — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8).",
-      "stars": "436",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+436 total",
-      "tags": [
-        "comfyui",
-        "facefusion",
-        "facefusion-2026",
-        "facefusion-fp8",
-        "facefusion-installer"
-      ]
-    },
-    {
-      "repo": "xuliang2024/video-watermark-remover",
-      "desc": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing.",
-      "stars": "431",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+431 total",
-      "tags": [
-        "ai-watermark-remover",
-        "hardsub",
-        "inpainting",
-        "logo-remover",
-        "remove-watermark-from-video"
-      ]
-    },
-    {
-      "repo": "lrahimi24/applio-fp8",
-      "desc": "Applio — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.1.6).",
-      "stars": "403",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+403 total",
-      "tags": [
-        "applio",
-        "applio-2026",
-        "applio-fp8",
-        "applio-installer",
-        "applio-portable"
       ]
     }
   ]

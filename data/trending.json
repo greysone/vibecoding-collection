@@ -1,28 +1,13 @@
 {
-  "fetchedAt": "2026-12-01T01:13:35.841Z",
+  "fetchedAt": "2026-12-02T10:14:58.524Z",
   "repos": [
-    {
-      "repo": "alesha-pro/llm.asm",
-      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": "4.2k",
-      "lang": "Assembly",
-      "license": "MIT",
-      "trend": "+4.2k total",
-      "tags": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "llm",
-        "machine-learning"
-      ]
-    },
     {
       "repo": "nexu-io/opengame",
       "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "stars": "4.1k",
+      "stars": "4.8k",
       "lang": "TypeScript",
       "license": "Apache-2.0",
-      "trend": "+4.1k total",
+      "trend": "+4.8k total",
       "tags": [
         "agent-skills",
         "ai-agents",
@@ -32,27 +17,27 @@
       ]
     },
     {
-      "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
-      "desc": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-      "stars": "1.7k",
-      "lang": "C++",
+      "repo": "alesha-pro/llm.asm",
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "stars": "4.7k",
+      "lang": "Assembly",
       "license": "MIT",
-      "trend": "+1.7k total",
+      "trend": "+4.7k total",
       "tags": [
-        "amd",
-        "artificial-intelligence",
-        "computer-vision",
-        "deep-learning",
-        "denoising"
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning"
       ]
     },
     {
       "repo": "sol1560/Captae",
       "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": "1.5k",
+      "stars": "1.7k",
       "lang": "Rust",
       "license": "AGPL-3.0",
-      "trend": "+1.5k total",
+      "trend": "+1.7k total",
       "tags": [
         "browser-extension",
         "downloader",
@@ -62,42 +47,21 @@
       ]
     },
     {
-      "repo": "chunkbuffer/gemma-3-local-ai-win64",
-      "desc": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
-      "stars": "619",
-      "lang": "Python",
+      "repo": "paipiange/uncensored-nsfw-ai-zh",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "stars": "614",
+      "lang": "HTML",
       "license": "MIT",
-      "trend": "+619 total",
-      "tags": [
-        "ai",
-        "desktop",
-        "download",
-        "free",
-        "gemma"
-      ]
-    },
-    {
-      "repo": "Graysons504/liveportrait-webui",
-      "desc": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
-      "stars": "512",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+512 total",
-      "tags": [
-        "comfyui",
-        "cuda",
-        "download",
-        "fp8",
-        "liveportrait"
-      ]
+      "trend": "+614 total",
+      "tags": []
     },
     {
       "repo": "Root0ne/gguf-radar",
       "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "stars": "511",
+      "stars": "605",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+511 total",
+      "trend": "+605 total",
       "tags": [
         "ai-security",
         "gguf",
@@ -107,27 +71,42 @@
       ]
     },
     {
-      "repo": "xuliang2024/video-watermark-remover",
-      "desc": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing.",
-      "stars": "502",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+502 total",
+      "repo": "mocasus/unprompted",
+      "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "stars": "515",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "trend": "+515 total",
       "tags": [
-        "ai-watermark-remover",
-        "hardsub",
-        "inpainting",
-        "logo-remover",
-        "remove-watermark-from-video"
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity"
+      ]
+    },
+    {
+      "repo": "Graysons504/liveportrait-webui",
+      "desc": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
+      "stars": "489",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+489 total",
+      "tags": [
+        "comfyui",
+        "cuda",
+        "download",
+        "fp8",
+        "liveportrait"
       ]
     },
     {
       "repo": "mays69426/oobabooga-webui",
       "desc": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
-      "stars": "502",
+      "stars": "478",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+502 total",
+      "trend": "+478 total",
       "tags": [
         "comfyui",
         "llm",
@@ -137,48 +116,57 @@
       ]
     },
     {
-      "repo": "mocasus/unprompted",
-      "desc": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
-      "stars": "464",
-      "lang": "JavaScript",
-      "license": "MIT",
-      "trend": "+464 total",
+      "repo": "ankurmans/caldrin-search-oss",
+      "desc": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+      "stars": "331",
+      "lang": "TypeScript",
+      "license": "AGPL-3.0",
+      "trend": "+331 total",
       "tags": [
-        "agent-skills",
-        "anti-slop",
-        "antigravity",
-        "claude-code",
-        "cursor-rules"
-      ]
-    },
-    {
-      "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-      "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-      "stars": "360",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+360 total",
-      "tags": [
-        "biosignals",
-        "electrophysiology",
-        "godot",
-        "language-models",
-        "llm"
+        "aeo",
+        "ai-visibility",
+        "cloudflare-workers",
+        "mcp",
+        "rank-tracking"
       ]
     },
     {
       "repo": "elderrampart/automatic1111-local-ai",
       "desc": "Automatic1111 Local Ai, Automatic1111 Local Ai Windows, Automatic1111 Local Ai, Automatic1111",
-      "stars": "339",
+      "stars": "328",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+339 total",
+      "trend": "+328 total",
       "tags": [
         "automatic1111",
         "automatic1111-2026",
         "automatic1111-installer",
         "automatic1111-local-ai",
         "automatic1111-portable"
+      ]
+    },
+    {
+      "repo": "starx237/readable-ai-writing",
+      "desc": "解决 GPT 不说人话问题的强效 prompt",
+      "stars": "319",
+      "lang": "Other",
+      "license": "CC-BY-4.0",
+      "trend": "+319 total",
+      "tags": []
+    },
+    {
+      "repo": "closure5573/facefusion-fp8",
+      "desc": "Facefusion Fp8, Facefusion Fp8 Windows, Facefusion Fp8, FaceFusion",
+      "stars": "316",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+316 total",
+      "tags": [
+        "comfyui",
+        "facefusion",
+        "facefusion-2026",
+        "facefusion-fp8",
+        "facefusion-installer"
       ]
     }
   ]

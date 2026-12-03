@@ -1,43 +1,28 @@
 {
-  "fetchedAt": "2026-12-02T10:14:58.524Z",
+  "fetchedAt": "2026-12-03T14:35:02.943Z",
   "repos": [
     {
-      "repo": "nexu-io/opengame",
-      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "stars": "4.8k",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+4.8k total",
+      "repo": "wrong-nebula/forma",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": "3.3k",
+      "lang": "Rust",
+      "license": "GPL-3.0",
+      "trend": "+3.3k total",
       "tags": [
-        "agent-skills",
+        "3d",
+        "3mf",
         "ai-agents",
-        "ai-game-generator",
-        "claude-code",
-        "codex"
-      ]
-    },
-    {
-      "repo": "alesha-pro/llm.asm",
-      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "stars": "4.7k",
-      "lang": "Assembly",
-      "license": "MIT",
-      "trend": "+4.7k total",
-      "tags": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "llm",
-        "machine-learning"
+        "cad",
+        "gltf"
       ]
     },
     {
       "repo": "sol1560/Captae",
       "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": "1.7k",
+      "stars": "1.8k",
       "lang": "Rust",
       "license": "AGPL-3.0",
-      "trend": "+1.7k total",
+      "trend": "+1.8k total",
       "tags": [
         "browser-extension",
         "downloader",
@@ -49,19 +34,19 @@
     {
       "repo": "paipiange/uncensored-nsfw-ai-zh",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "stars": "614",
+      "stars": "1.0k",
       "lang": "HTML",
       "license": "MIT",
-      "trend": "+614 total",
+      "trend": "+1.0k total",
       "tags": []
     },
     {
       "repo": "Root0ne/gguf-radar",
       "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "stars": "605",
+      "stars": "639",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+605 total",
+      "trend": "+639 total",
       "tags": [
         "ai-security",
         "gguf",
@@ -73,10 +58,10 @@
     {
       "repo": "mocasus/unprompted",
       "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-      "stars": "515",
+      "stars": "550",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+515 total",
+      "trend": "+550 total",
       "tags": [
         "accessibility",
         "agent-skills",
@@ -86,87 +71,102 @@
       ]
     },
     {
-      "repo": "Graysons504/liveportrait-webui",
-      "desc": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
-      "stars": "489",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+489 total",
+      "repo": "lumtekvn/lumreels",
+      "desc": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+      "stars": "455",
+      "lang": "JavaScript",
+      "license": "NOASSERTION",
+      "trend": "+455 total",
       "tags": [
-        "comfyui",
-        "cuda",
-        "download",
-        "fp8",
-        "liveportrait"
-      ]
-    },
-    {
-      "repo": "mays69426/oobabooga-webui",
-      "desc": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
-      "stars": "478",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+478 total",
-      "tags": [
-        "comfyui",
-        "llm",
-        "ollama",
-        "oobabooga",
-        "oobabooga-2026"
-      ]
-    },
-    {
-      "repo": "ankurmans/caldrin-search-oss",
-      "desc": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
-      "stars": "331",
-      "lang": "TypeScript",
-      "license": "AGPL-3.0",
-      "trend": "+331 total",
-      "tags": [
-        "aeo",
-        "ai-visibility",
-        "cloudflare-workers",
+        "ai-agents",
+        "claude",
         "mcp",
-        "rank-tracking"
-      ]
-    },
-    {
-      "repo": "elderrampart/automatic1111-local-ai",
-      "desc": "Automatic1111 Local Ai, Automatic1111 Local Ai Windows, Automatic1111 Local Ai, Automatic1111",
-      "stars": "328",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+328 total",
-      "tags": [
-        "automatic1111",
-        "automatic1111-2026",
-        "automatic1111-installer",
-        "automatic1111-local-ai",
-        "automatic1111-portable"
+        "reels",
+        "short-video"
       ]
     },
     {
       "repo": "starx237/readable-ai-writing",
       "desc": "解决 GPT 不说人话问题的强效 prompt",
-      "stars": "319",
+      "stars": "363",
       "lang": "Other",
       "license": "CC-BY-4.0",
-      "trend": "+319 total",
+      "trend": "+363 total",
       "tags": []
     },
     {
-      "repo": "closure5573/facefusion-fp8",
-      "desc": "Facefusion Fp8, Facefusion Fp8 Windows, Facefusion Fp8, FaceFusion",
-      "stars": "316",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+316 total",
+      "repo": "nileshgroup1991/izotope-nectar-4",
+      "desc": "iZotope Nectar 4 - vocal production plugin for AI-assisted vocal chains, pitch correction and harmony generation on Windows 10/11",
+      "stars": "334",
+      "lang": "Rust",
+      "license": "NOASSERTION",
+      "trend": "+334 total",
       "tags": [
-        "comfyui",
-        "facefusion",
-        "facefusion-2026",
-        "facefusion-fp8",
-        "facefusion-installer"
+        "download-izotope-nectar-4",
+        "harmony-plugin",
+        "izotope-nectar",
+        "izotope-nectar-4",
+        "izotope-nectar-4-download"
+      ]
+    },
+    {
+      "repo": "webstudiocode9/pika-art-pro",
+      "desc": "Pika Art Pro for Windows 10/11. Generates AI images and videos from text prompts, edits results with upscaling and background removal, and exports finished artwork for print or social media.",
+      "stars": "332",
+      "lang": "Rust",
+      "license": "NOASSERTION",
+      "trend": "+332 total",
+      "tags": [
+        "pika-art",
+        "pika-art-download",
+        "pika-art-free",
+        "pika-art-installer",
+        "pika-art-pro"
+      ]
+    },
+    {
+      "repo": "walkerjoko/lovo-ai-pro-2026",
+      "desc": "Lovo AI Pro 2026 for Windows 10/11. Generates voiceovers and narration from scripts, letting creators produce lifelike speech for videos, audiobooks and ads without hiring studio talent.",
+      "stars": "331",
+      "lang": "Rust",
+      "license": "NOASSERTION",
+      "trend": "+331 total",
+      "tags": [
+        "desktop-app",
+        "lovo-ai-pro-2026",
+        "lovo-ai-pro-2026-download",
+        "lovo-ai-pro-2026-free",
+        "lovo-ai-pro-2026-installer"
+      ]
+    },
+    {
+      "repo": "ronalde2781/pictory-ai-pro",
+      "desc": "Pictory AI Pro for Windows 10/11. Turns long videos and text scripts into short branded clips with AI, auto captions and voiceover, then exports them for social media and presentations.",
+      "stars": "330",
+      "lang": "Rust",
+      "license": "NOASSERTION",
+      "trend": "+330 total",
+      "tags": [
+        "pictory-ai",
+        "pictory-ai-download",
+        "pictory-ai-free",
+        "pictory-ai-installer",
+        "pictory-ai-pro"
+      ]
+    },
+    {
+      "repo": "manuelsolutions/typecast-ai-pro",
+      "desc": "Typecast AI Pro for Windows 10/11. Generates natural-sounding voiceovers from scripts by picking AI voices, tuning pitch and emotion, and exporting audio for videos, podcasts and e-learning modules.",
+      "stars": "330",
+      "lang": "Rust",
+      "license": "NOASSERTION",
+      "trend": "+330 total",
+      "tags": [
+        "typecast-ai",
+        "typecast-ai-download",
+        "typecast-ai-free",
+        "typecast-ai-installer",
+        "typecast-ai-pro"
       ]
     }
   ]

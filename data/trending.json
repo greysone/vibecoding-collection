@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-03T14:35:02.943Z",
+  "fetchedAt": "2026-12-04T13:07:04.872Z",
   "repos": [
     {
       "repo": "wrong-nebula/forma",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": "3.3k",
+      "stars": "6.7k",
       "lang": "Rust",
       "license": "GPL-3.0",
-      "trend": "+3.3k total",
+      "trend": "+6.7k total",
       "tags": [
         "3d",
         "3mf",
@@ -17,36 +17,21 @@
       ]
     },
     {
-      "repo": "sol1560/Captae",
-      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": "1.8k",
-      "lang": "Rust",
-      "license": "AGPL-3.0",
-      "trend": "+1.8k total",
-      "tags": [
-        "browser-extension",
-        "downloader",
-        "mcp",
-        "media-library",
-        "rust"
-      ]
-    },
-    {
       "repo": "paipiange/uncensored-nsfw-ai-zh",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "stars": "1.0k",
+      "stars": "1.2k",
       "lang": "HTML",
       "license": "MIT",
-      "trend": "+1.0k total",
+      "trend": "+1.2k total",
       "tags": []
     },
     {
       "repo": "Root0ne/gguf-radar",
       "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "stars": "639",
+      "stars": "667",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+639 total",
+      "trend": "+667 total",
       "tags": [
         "ai-security",
         "gguf",
@@ -58,10 +43,10 @@
     {
       "repo": "mocasus/unprompted",
       "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-      "stars": "550",
+      "stars": "631",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+550 total",
+      "trend": "+631 total",
       "tags": [
         "accessibility",
         "agent-skills",
@@ -73,10 +58,10 @@
     {
       "repo": "lumtekvn/lumreels",
       "desc": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-      "stars": "455",
+      "stars": "512",
       "lang": "JavaScript",
       "license": "NOASSERTION",
-      "trend": "+455 total",
+      "trend": "+512 total",
       "tags": [
         "ai-agents",
         "claude",
@@ -86,13 +71,58 @@
       ]
     },
     {
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "stars": "411",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+411 total",
+      "tags": [
+        "ai-agent",
+        "dictation",
+        "telegram",
+        "whisper",
+        "windows"
+      ]
+    },
+    {
       "repo": "starx237/readable-ai-writing",
       "desc": "解决 GPT 不说人话问题的强效 prompt",
-      "stars": "363",
+      "stars": "393",
       "lang": "Other",
       "license": "CC-BY-4.0",
-      "trend": "+363 total",
+      "trend": "+393 total",
       "tags": []
+    },
+    {
+      "repo": "seeARMS/keystone",
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "stars": "375",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+375 total",
+      "tags": [
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai"
+      ]
+    },
+    {
+      "repo": "l0K1ngg/how-to-train-your-gpt-zh",
+      "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "stars": "356",
+      "lang": "Jupyter Notebook",
+      "license": "MIT",
+      "trend": "+356 total",
+      "tags": [
+        "chinese",
+        "deep-learning",
+        "from-scratch",
+        "gpt",
+        "llm"
+      ]
     },
     {
       "repo": "nileshgroup1991/izotope-nectar-4",
@@ -137,36 +167,6 @@
         "lovo-ai-pro-2026-download",
         "lovo-ai-pro-2026-free",
         "lovo-ai-pro-2026-installer"
-      ]
-    },
-    {
-      "repo": "ronalde2781/pictory-ai-pro",
-      "desc": "Pictory AI Pro for Windows 10/11. Turns long videos and text scripts into short branded clips with AI, auto captions and voiceover, then exports them for social media and presentations.",
-      "stars": "330",
-      "lang": "Rust",
-      "license": "NOASSERTION",
-      "trend": "+330 total",
-      "tags": [
-        "pictory-ai",
-        "pictory-ai-download",
-        "pictory-ai-free",
-        "pictory-ai-installer",
-        "pictory-ai-pro"
-      ]
-    },
-    {
-      "repo": "manuelsolutions/typecast-ai-pro",
-      "desc": "Typecast AI Pro for Windows 10/11. Generates natural-sounding voiceovers from scripts by picking AI voices, tuning pitch and emotion, and exporting audio for videos, podcasts and e-learning modules.",
-      "stars": "330",
-      "lang": "Rust",
-      "license": "NOASSERTION",
-      "trend": "+330 total",
-      "tags": [
-        "typecast-ai",
-        "typecast-ai-download",
-        "typecast-ai-free",
-        "typecast-ai-installer",
-        "typecast-ai-pro"
       ]
     }
   ]

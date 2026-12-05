@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-04T13:07:04.872Z",
+  "fetchedAt": "2026-12-05T06:21:06.600Z",
   "repos": [
     {
       "repo": "wrong-nebula/forma",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": "6.7k",
+      "stars": "8.1k",
       "lang": "Rust",
       "license": "GPL-3.0",
-      "trend": "+6.7k total",
+      "trend": "+8.1k total",
       "tags": [
         "3d",
         "3mf",
@@ -26,81 +26,12 @@
       "tags": []
     },
     {
-      "repo": "Root0ne/gguf-radar",
-      "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "stars": "667",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+667 total",
-      "tags": [
-        "ai-security",
-        "gguf",
-        "llm-security",
-        "malware-analysis",
-        "safetensors"
-      ]
-    },
-    {
-      "repo": "mocasus/unprompted",
-      "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-      "stars": "631",
-      "lang": "JavaScript",
-      "license": "MIT",
-      "trend": "+631 total",
-      "tags": [
-        "accessibility",
-        "agent-skills",
-        "ai-agents",
-        "anti-slop",
-        "antigravity"
-      ]
-    },
-    {
-      "repo": "lumtekvn/lumreels",
-      "desc": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-      "stars": "512",
-      "lang": "JavaScript",
-      "license": "NOASSERTION",
-      "trend": "+512 total",
-      "tags": [
-        "ai-agents",
-        "claude",
-        "mcp",
-        "reels",
-        "short-video"
-      ]
-    },
-    {
-      "repo": "sarvarbekabdupattoyev/dictator-win",
-      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-      "stars": "411",
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "trend": "+411 total",
-      "tags": [
-        "ai-agent",
-        "dictation",
-        "telegram",
-        "whisper",
-        "windows"
-      ]
-    },
-    {
-      "repo": "starx237/readable-ai-writing",
-      "desc": "解决 GPT 不说人话问题的强效 prompt",
-      "stars": "393",
-      "lang": "Other",
-      "license": "CC-BY-4.0",
-      "trend": "+393 total",
-      "tags": []
-    },
-    {
       "repo": "seeARMS/keystone",
       "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "stars": "375",
+      "stars": "783",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+375 total",
+      "trend": "+783 total",
       "tags": [
         "ai-key",
         "computer-vision",
@@ -110,12 +41,96 @@
       ]
     },
     {
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "stars": "753",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+753 total",
+      "tags": [
+        "ai-agent",
+        "dictation",
+        "telegram",
+        "whisper",
+        "windows"
+      ]
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "stars": "658",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "trend": "+658 total",
+      "tags": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity"
+      ]
+    },
+    {
+      "repo": "xuliang2024/wechat-notify-agent",
+      "desc": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "stars": "469",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+469 total",
+      "tags": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "cursor",
+        "docker"
+      ]
+    },
+    {
+      "repo": "rinbayconra1977/mit-institute-free-ai-api",
+      "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "stars": "441",
+      "lang": "Other",
+      "license": "MIT",
+      "trend": "+441 total",
+      "tags": [
+        "ai-api",
+        "ai-models",
+        "api-gateway",
+        "artificial-intelligence",
+        "chatbot"
+      ]
+    },
+    {
+      "repo": "okimesem1983/blender-ai-mcp-addon",
+      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "stars": "435",
+      "lang": "Other",
+      "license": "MIT",
+      "trend": "+435 total",
+      "tags": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai"
+      ]
+    },
+    {
+      "repo": "starx237/readable-ai-writing",
+      "desc": "解决 GPT 不说人话问题的强效 prompt",
+      "stars": "400",
+      "lang": "Other",
+      "license": "CC-BY-4.0",
+      "trend": "+400 total",
+      "tags": []
+    },
+    {
       "repo": "l0K1ngg/how-to-train-your-gpt-zh",
       "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": "356",
+      "stars": "392",
       "lang": "Jupyter Notebook",
       "license": "MIT",
-      "trend": "+356 total",
+      "trend": "+392 total",
       "tags": [
         "chinese",
         "deep-learning",
@@ -123,6 +138,15 @@
         "gpt",
         "llm"
       ]
+    },
+    {
+      "repo": "DimitriFourny/vibeOS",
+      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "stars": "370",
+      "lang": "Rust",
+      "license": "MIT",
+      "trend": "+370 total",
+      "tags": []
     },
     {
       "repo": "nileshgroup1991/izotope-nectar-4",
@@ -137,36 +161,6 @@
         "izotope-nectar",
         "izotope-nectar-4",
         "izotope-nectar-4-download"
-      ]
-    },
-    {
-      "repo": "webstudiocode9/pika-art-pro",
-      "desc": "Pika Art Pro for Windows 10/11. Generates AI images and videos from text prompts, edits results with upscaling and background removal, and exports finished artwork for print or social media.",
-      "stars": "332",
-      "lang": "Rust",
-      "license": "NOASSERTION",
-      "trend": "+332 total",
-      "tags": [
-        "pika-art",
-        "pika-art-download",
-        "pika-art-free",
-        "pika-art-installer",
-        "pika-art-pro"
-      ]
-    },
-    {
-      "repo": "walkerjoko/lovo-ai-pro-2026",
-      "desc": "Lovo AI Pro 2026 for Windows 10/11. Generates voiceovers and narration from scripts, letting creators produce lifelike speech for videos, audiobooks and ads without hiring studio talent.",
-      "stars": "331",
-      "lang": "Rust",
-      "license": "NOASSERTION",
-      "trend": "+331 total",
-      "tags": [
-        "desktop-app",
-        "lovo-ai-pro-2026",
-        "lovo-ai-pro-2026-download",
-        "lovo-ai-pro-2026-free",
-        "lovo-ai-pro-2026-installer"
       ]
     }
   ]

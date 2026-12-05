@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-05T06:21:06.600Z",
+  "fetchedAt": "2026-12-05T19:56:38.005Z",
   "repos": [
     {
       "repo": "wrong-nebula/forma",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": "8.1k",
+      "stars": "9.4k",
       "lang": "Rust",
       "license": "GPL-3.0",
-      "trend": "+8.1k total",
+      "trend": "+9.4k total",
       "tags": [
         "3d",
         "3mf",
@@ -19,19 +19,19 @@
     {
       "repo": "paipiange/uncensored-nsfw-ai-zh",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "stars": "1.2k",
+      "stars": "1.3k",
       "lang": "HTML",
       "license": "MIT",
-      "trend": "+1.2k total",
+      "trend": "+1.3k total",
       "tags": []
     },
     {
       "repo": "seeARMS/keystone",
       "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "stars": "783",
+      "stars": "1.0k",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+783 total",
+      "trend": "+1.0k total",
       "tags": [
         "ai-key",
         "computer-vision",
@@ -41,57 +41,12 @@
       ]
     },
     {
-      "repo": "sarvarbekabdupattoyev/dictator-win",
-      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-      "stars": "753",
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "trend": "+753 total",
-      "tags": [
-        "ai-agent",
-        "dictation",
-        "telegram",
-        "whisper",
-        "windows"
-      ]
-    },
-    {
-      "repo": "mocasus/unprompted",
-      "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
-      "stars": "658",
-      "lang": "JavaScript",
-      "license": "MIT",
-      "trend": "+658 total",
-      "tags": [
-        "accessibility",
-        "agent-skills",
-        "ai-agents",
-        "anti-slop",
-        "antigravity"
-      ]
-    },
-    {
-      "repo": "xuliang2024/wechat-notify-agent",
-      "desc": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-      "stars": "469",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+469 total",
-      "tags": [
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "cursor",
-        "docker"
-      ]
-    },
-    {
       "repo": "rinbayconra1977/mit-institute-free-ai-api",
       "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "stars": "441",
+      "stars": "826",
       "lang": "Other",
       "license": "MIT",
-      "trend": "+441 total",
+      "trend": "+826 total",
       "tags": [
         "ai-api",
         "ai-models",
@@ -103,10 +58,10 @@
     {
       "repo": "okimesem1983/blender-ai-mcp-addon",
       "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "stars": "435",
+      "stars": "805",
       "lang": "Other",
       "license": "MIT",
-      "trend": "+435 total",
+      "trend": "+805 total",
       "tags": [
         "ai-agents",
         "ai-assistant",
@@ -116,21 +71,66 @@
       ]
     },
     {
-      "repo": "starx237/readable-ai-writing",
-      "desc": "解决 GPT 不说人话问题的强效 prompt",
-      "stars": "400",
-      "lang": "Other",
-      "license": "CC-BY-4.0",
-      "trend": "+400 total",
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "stars": "758",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+758 total",
+      "tags": [
+        "ai-agent",
+        "dictation",
+        "telegram",
+        "whisper",
+        "windows"
+      ]
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+      "stars": "675",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "trend": "+675 total",
+      "tags": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity"
+      ]
+    },
+    {
+      "repo": "DimitriFourny/vibeOS",
+      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "stars": "564",
+      "lang": "Rust",
+      "license": "MIT",
+      "trend": "+564 total",
       "tags": []
+    },
+    {
+      "repo": "xuliang2024/wechat-notify-agent",
+      "desc": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "stars": "505",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+505 total",
+      "tags": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "cursor",
+        "docker"
+      ]
     },
     {
       "repo": "l0K1ngg/how-to-train-your-gpt-zh",
       "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": "392",
+      "stars": "433",
       "lang": "Jupyter Notebook",
       "license": "MIT",
-      "trend": "+392 total",
+      "trend": "+433 total",
       "tags": [
         "chinese",
         "deep-learning",
@@ -140,12 +140,12 @@
       ]
     },
     {
-      "repo": "DimitriFourny/vibeOS",
-      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": "370",
-      "lang": "Rust",
-      "license": "MIT",
-      "trend": "+370 total",
+      "repo": "starx237/readable-ai-writing",
+      "desc": "解决 GPT 不说人话问题的强效 prompt",
+      "stars": "410",
+      "lang": "Other",
+      "license": "CC-BY-4.0",
+      "trend": "+410 total",
       "tags": []
     },
     {

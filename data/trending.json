@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-05T19:56:38.005Z",
+  "fetchedAt": "2026-12-06T06:05:39.603Z",
   "repos": [
     {
       "repo": "wrong-nebula/forma",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": "9.4k",
+      "stars": "10.2k",
       "lang": "Rust",
       "license": "GPL-3.0",
-      "trend": "+9.4k total",
+      "trend": "+10.2k total",
       "tags": [
         "3d",
         "3mf",
@@ -26,27 +26,12 @@
       "tags": []
     },
     {
-      "repo": "seeARMS/keystone",
-      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "stars": "1.0k",
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "trend": "+1.0k total",
-      "tags": [
-        "ai-key",
-        "computer-vision",
-        "home-assistant",
-        "homelab",
-        "local-ai"
-      ]
-    },
-    {
       "repo": "rinbayconra1977/mit-institute-free-ai-api",
       "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "stars": "826",
+      "stars": "1.2k",
       "lang": "Other",
       "license": "MIT",
-      "trend": "+826 total",
+      "trend": "+1.2k total",
       "tags": [
         "ai-api",
         "ai-models",
@@ -58,10 +43,10 @@
     {
       "repo": "okimesem1983/blender-ai-mcp-addon",
       "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "stars": "805",
+      "stars": "1.2k",
       "lang": "Other",
       "license": "MIT",
-      "trend": "+805 total",
+      "trend": "+1.2k total",
       "tags": [
         "ai-agents",
         "ai-assistant",
@@ -71,12 +56,27 @@
       ]
     },
     {
-      "repo": "sarvarbekabdupattoyev/dictator-win",
-      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-      "stars": "758",
+      "repo": "seeARMS/keystone",
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "stars": "1.1k",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+758 total",
+      "trend": "+1.1k total",
+      "tags": [
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai"
+      ]
+    },
+    {
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "stars": "759",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+759 total",
       "tags": [
         "ai-agent",
         "dictation",
@@ -88,10 +88,10 @@
     {
       "repo": "mocasus/unprompted",
       "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-      "stars": "675",
+      "stars": "688",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+675 total",
+      "trend": "+688 total",
       "tags": [
         "accessibility",
         "agent-skills",
@@ -103,10 +103,10 @@
     {
       "repo": "DimitriFourny/vibeOS",
       "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": "564",
+      "stars": "629",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+564 total",
+      "trend": "+629 total",
       "tags": []
     },
     {
@@ -127,10 +127,10 @@
     {
       "repo": "l0K1ngg/how-to-train-your-gpt-zh",
       "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": "433",
+      "stars": "444",
       "lang": "Jupyter Notebook",
       "license": "MIT",
-      "trend": "+433 total",
+      "trend": "+444 total",
       "tags": [
         "chinese",
         "deep-learning",
@@ -140,28 +140,28 @@
       ]
     },
     {
-      "repo": "starx237/readable-ai-writing",
-      "desc": "解决 GPT 不说人话问题的强效 prompt",
-      "stars": "410",
-      "lang": "Other",
-      "license": "CC-BY-4.0",
-      "trend": "+410 total",
-      "tags": []
+      "repo": "Donglai-Wang/scholar-board",
+      "desc": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+      "stars": "415",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "trend": "+415 total",
+      "tags": [
+        "ai-agent",
+        "ap-courses",
+        "canvas",
+        "college-admissions",
+        "deepseek"
+      ]
     },
     {
-      "repo": "nileshgroup1991/izotope-nectar-4",
-      "desc": "iZotope Nectar 4 - vocal production plugin for AI-assisted vocal chains, pitch correction and harmony generation on Windows 10/11",
-      "stars": "334",
-      "lang": "Rust",
-      "license": "NOASSERTION",
-      "trend": "+334 total",
-      "tags": [
-        "download-izotope-nectar-4",
-        "harmony-plugin",
-        "izotope-nectar",
-        "izotope-nectar-4",
-        "izotope-nectar-4-download"
-      ]
+      "repo": "starx237/readable-ai-writing",
+      "desc": "解决 GPT 不说人话问题的强效 prompt",
+      "stars": "412",
+      "lang": "Other",
+      "license": "CC-BY-4.0",
+      "trend": "+412 total",
+      "tags": []
     }
   ]
 }

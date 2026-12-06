@@ -1,19 +1,34 @@
 {
-  "fetchedAt": "2026-12-06T06:05:39.603Z",
+  "fetchedAt": "2026-12-06T19:55:55.544Z",
   "repos": [
     {
       "repo": "wrong-nebula/forma",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": "10.2k",
+      "stars": "11.0k",
       "lang": "Rust",
       "license": "GPL-3.0",
-      "trend": "+10.2k total",
+      "trend": "+11.0k total",
       "tags": [
         "3d",
         "3mf",
         "ai-agents",
         "cad",
         "gltf"
+      ]
+    },
+    {
+      "repo": "okimesem1983/blender-ai-mcp-addon",
+      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "stars": "1.6k",
+      "lang": "Other",
+      "license": "MIT",
+      "trend": "+1.6k total",
+      "tags": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai"
       ]
     },
     {
@@ -26,42 +41,12 @@
       "tags": []
     },
     {
-      "repo": "rinbayconra1977/mit-institute-free-ai-api",
-      "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "stars": "1.2k",
-      "lang": "Other",
-      "license": "MIT",
-      "trend": "+1.2k total",
-      "tags": [
-        "ai-api",
-        "ai-models",
-        "api-gateway",
-        "artificial-intelligence",
-        "chatbot"
-      ]
-    },
-    {
-      "repo": "okimesem1983/blender-ai-mcp-addon",
-      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "stars": "1.2k",
-      "lang": "Other",
-      "license": "MIT",
-      "trend": "+1.2k total",
-      "tags": [
-        "ai-agents",
-        "ai-assistant",
-        "blender",
-        "blender-addon",
-        "blender-ai"
-      ]
-    },
-    {
       "repo": "seeARMS/keystone",
       "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "stars": "1.1k",
+      "stars": "1.2k",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+1.1k total",
+      "trend": "+1.2k total",
       "tags": [
         "ai-key",
         "computer-vision",
@@ -73,10 +58,10 @@
     {
       "repo": "sarvarbekabdupattoyev/dictator-win",
       "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-      "stars": "759",
+      "stars": "755",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+759 total",
+      "trend": "+755 total",
       "tags": [
         "ai-agent",
         "dictation",
@@ -86,12 +71,21 @@
       ]
     },
     {
+      "repo": "DimitriFourny/vibeOS",
+      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "stars": "731",
+      "lang": "Rust",
+      "license": "MIT",
+      "trend": "+731 total",
+      "tags": []
+    },
+    {
       "repo": "mocasus/unprompted",
       "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-      "stars": "688",
+      "stars": "698",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+688 total",
+      "trend": "+698 total",
       "tags": [
         "accessibility",
         "agent-skills",
@@ -101,21 +95,12 @@
       ]
     },
     {
-      "repo": "DimitriFourny/vibeOS",
-      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": "629",
-      "lang": "Rust",
-      "license": "MIT",
-      "trend": "+629 total",
-      "tags": []
-    },
-    {
       "repo": "xuliang2024/wechat-notify-agent",
       "desc": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-      "stars": "505",
+      "stars": "491",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+505 total",
+      "trend": "+491 total",
       "tags": [
         "ai-agent",
         "claude-code",
@@ -125,12 +110,27 @@
       ]
     },
     {
+      "repo": "HKUDS/Game-Anything",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "stars": "465",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "trend": "+465 total",
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning"
+      ]
+    },
+    {
       "repo": "l0K1ngg/how-to-train-your-gpt-zh",
       "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": "444",
+      "stars": "454",
       "lang": "Jupyter Notebook",
       "license": "MIT",
-      "trend": "+444 total",
+      "trend": "+454 total",
       "tags": [
         "chinese",
         "deep-learning",
@@ -142,10 +142,10 @@
     {
       "repo": "Donglai-Wang/scholar-board",
       "desc": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
-      "stars": "415",
+      "stars": "445",
       "lang": "TypeScript",
       "license": "MIT",
-      "trend": "+415 total",
+      "trend": "+445 total",
       "tags": [
         "ai-agent",
         "ap-courses",
@@ -157,10 +157,10 @@
     {
       "repo": "starx237/readable-ai-writing",
       "desc": "解决 GPT 不说人话问题的强效 prompt",
-      "stars": "412",
+      "stars": "416",
       "lang": "Other",
       "license": "CC-BY-4.0",
-      "trend": "+412 total",
+      "trend": "+416 total",
       "tags": []
     }
   ]

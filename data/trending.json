@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-06T19:55:55.544Z",
+  "fetchedAt": "2026-12-07T06:35:27.403Z",
   "repos": [
     {
       "repo": "wrong-nebula/forma",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": "11.0k",
+      "stars": "11.7k",
       "lang": "Rust",
       "license": "GPL-3.0",
-      "trend": "+11.0k total",
+      "trend": "+11.7k total",
       "tags": [
         "3d",
         "3mf",
@@ -56,66 +56,12 @@
       ]
     },
     {
-      "repo": "sarvarbekabdupattoyev/dictator-win",
-      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-      "stars": "755",
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "trend": "+755 total",
-      "tags": [
-        "ai-agent",
-        "dictation",
-        "telegram",
-        "whisper",
-        "windows"
-      ]
-    },
-    {
-      "repo": "DimitriFourny/vibeOS",
-      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": "731",
-      "lang": "Rust",
-      "license": "MIT",
-      "trend": "+731 total",
-      "tags": []
-    },
-    {
-      "repo": "mocasus/unprompted",
-      "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-      "stars": "698",
-      "lang": "JavaScript",
-      "license": "MIT",
-      "trend": "+698 total",
-      "tags": [
-        "accessibility",
-        "agent-skills",
-        "ai-agents",
-        "anti-slop",
-        "antigravity"
-      ]
-    },
-    {
-      "repo": "xuliang2024/wechat-notify-agent",
-      "desc": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-      "stars": "491",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+491 total",
-      "tags": [
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "cursor",
-        "docker"
-      ]
-    },
-    {
       "repo": "HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
-      "stars": "465",
+      "stars": "1.1k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+465 total",
+      "trend": "+1.1k total",
       "tags": [
         "agentic-ai",
         "ai-agents",
@@ -125,12 +71,36 @@
       ]
     },
     {
+      "repo": "DimitriFourny/vibeOS",
+      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "stars": "790",
+      "lang": "Rust",
+      "license": "MIT",
+      "trend": "+790 total",
+      "tags": []
+    },
+    {
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "stars": "757",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+757 total",
+      "tags": [
+        "ai-agent",
+        "dictation",
+        "telegram",
+        "whisper",
+        "windows"
+      ]
+    },
+    {
       "repo": "l0K1ngg/how-to-train-your-gpt-zh",
       "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": "454",
+      "stars": "503",
       "lang": "Jupyter Notebook",
       "license": "MIT",
-      "trend": "+454 total",
+      "trend": "+503 total",
       "tags": [
         "chinese",
         "deep-learning",
@@ -140,12 +110,27 @@
       ]
     },
     {
+      "repo": "xuliang2024/wechat-notify-agent",
+      "desc": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "stars": "492",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+492 total",
+      "tags": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "cursor",
+        "docker"
+      ]
+    },
+    {
       "repo": "Donglai-Wang/scholar-board",
       "desc": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
-      "stars": "445",
+      "stars": "465",
       "lang": "TypeScript",
       "license": "MIT",
-      "trend": "+445 total",
+      "trend": "+465 total",
       "tags": [
         "ai-agent",
         "ap-courses",
@@ -155,13 +140,28 @@
       ]
     },
     {
-      "repo": "starx237/readable-ai-writing",
-      "desc": "解决 GPT 不说人话问题的强效 prompt",
-      "stars": "416",
-      "lang": "Other",
-      "license": "CC-BY-4.0",
-      "trend": "+416 total",
+      "repo": "coytx/gora",
+      "desc": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+      "stars": "413",
+      "lang": "TypeScript",
+      "license": "AGPL-3.0",
+      "trend": "+413 total",
       "tags": []
+    },
+    {
+      "repo": "theNetworkChuck/the-burrow",
+      "desc": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+      "stars": "317",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "trend": "+317 total",
+      "tags": [
+        "bun",
+        "dashboard",
+        "family-portal",
+        "home-assistant",
+        "networkchuck"
+      ]
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-08T01:24:30.200Z",
+  "fetchedAt": "2026-12-08T23:11:11.498Z",
   "repos": [
     {
       "repo": "wrong-nebula/sculta",
-      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": "12.8k",
+      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars": "13.9k",
       "lang": "Rust",
       "license": "GPL-3.0",
-      "trend": "+12.8k total",
+      "trend": "+13.9k total",
       "tags": [
         "3d",
         "3mf",
@@ -19,10 +19,10 @@
     {
       "repo": "HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
-      "stars": "2.4k",
+      "stars": "3.5k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+2.4k total",
+      "trend": "+3.5k total",
       "tags": [
         "agentic-ai",
         "ai-agents",
@@ -42,11 +42,11 @@
     },
     {
       "repo": "seeARMS/keystone",
-      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "stars": "1.3k",
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+      "stars": "1.4k",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+1.3k total",
+      "trend": "+1.4k total",
       "tags": [
         "ai-key",
         "ai-port",
@@ -56,36 +56,21 @@
       ]
     },
     {
-      "repo": "DimitriFourny/vibeOS",
-      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": "868",
+      "repo": "sai2fast/zword",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "stars": "1.2k",
       "lang": "Rust",
-      "license": "MIT",
-      "trend": "+868 total",
-      "tags": []
-    },
-    {
-      "repo": "sarvarbekabdupattoyev/dictator-win",
-      "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-      "stars": "819",
-      "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+819 total",
-      "tags": [
-        "agent-memory",
-        "ai-agent",
-        "computer-use",
-        "desktop-automation",
-        "dictation"
-      ]
+      "trend": "+1.2k total",
+      "tags": []
     },
     {
       "repo": "EL4CTEO/rust-blender-mcp",
       "desc": "Blender MCP, in Rust. 20x faster tool calls.",
-      "stars": "754",
+      "stars": "999",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+754 total",
+      "trend": "+999 total",
       "tags": [
         "3d",
         "3d-modeling",
@@ -95,27 +80,36 @@
       ]
     },
     {
-      "repo": "l0K1ngg/how-to-train-your-gpt-zh",
-      "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": "560",
-      "lang": "Jupyter Notebook",
+      "repo": "DimitriFourny/vibeOS",
+      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "stars": "904",
+      "lang": "Rust",
       "license": "MIT",
-      "trend": "+560 total",
+      "trend": "+904 total",
+      "tags": []
+    },
+    {
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "stars": "818",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+818 total",
       "tags": [
-        "chinese",
-        "deep-learning",
-        "from-scratch",
-        "gpt",
-        "llm"
+        "agent-memory",
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "dictation"
       ]
     },
     {
       "repo": "liebridunin1973/meshmuse",
       "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "stars": "423",
+      "stars": "775",
       "lang": "Other",
       "license": "MIT",
-      "trend": "+423 total",
+      "trend": "+775 total",
       "tags": [
         "3d-modeling",
         "ai-3d",
@@ -125,21 +119,12 @@
       ]
     },
     {
-      "repo": "coytx/gora",
-      "desc": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
-      "stars": "419",
-      "lang": "TypeScript",
-      "license": "AGPL-3.0",
-      "trend": "+419 total",
-      "tags": []
-    },
-    {
       "repo": "aporiafox/AI-Xue",
       "desc": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-      "stars": "410",
+      "stars": "699",
       "lang": "Typst",
       "license": "NOASSERTION",
-      "trend": "+410 total",
+      "trend": "+699 total",
       "tags": [
         "ai",
         "chinese",
@@ -149,13 +134,34 @@
       ]
     },
     {
-      "repo": "sai2fast/zword",
-      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": "384",
-      "lang": "Rust",
-      "license": "Apache-2.0",
-      "trend": "+384 total",
-      "tags": []
+      "repo": "onuncapca1973/patchmind-free-api-for-blender",
+      "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "stars": "636",
+      "lang": "Other",
+      "license": "GPL-3.0",
+      "trend": "+636 total",
+      "tags": [
+        "3d-modeling",
+        "3d-sculpting",
+        "ai",
+        "ai-materials",
+        "ai-texturing"
+      ]
+    },
+    {
+      "repo": "l0K1ngg/how-to-train-your-gpt-zh",
+      "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "stars": "624",
+      "lang": "Jupyter Notebook",
+      "license": "MIT",
+      "trend": "+624 total",
+      "tags": [
+        "chinese",
+        "deep-learning",
+        "from-scratch",
+        "gpt",
+        "llm"
+      ]
     }
   ]
 }

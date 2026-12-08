@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-07T06:35:27.403Z",
+  "fetchedAt": "2026-12-08T01:24:30.200Z",
   "repos": [
     {
-      "repo": "wrong-nebula/forma",
+      "repo": "wrong-nebula/sculta",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": "11.7k",
+      "stars": "12.8k",
       "lang": "Rust",
       "license": "GPL-3.0",
-      "trend": "+11.7k total",
+      "trend": "+12.8k total",
       "tags": [
         "3d",
         "3mf",
@@ -17,51 +17,12 @@
       ]
     },
     {
-      "repo": "okimesem1983/blender-ai-mcp-addon",
-      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "stars": "1.6k",
-      "lang": "Other",
-      "license": "MIT",
-      "trend": "+1.6k total",
-      "tags": [
-        "ai-agents",
-        "ai-assistant",
-        "blender",
-        "blender-addon",
-        "blender-ai"
-      ]
-    },
-    {
-      "repo": "paipiange/uncensored-nsfw-ai-zh",
-      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "stars": "1.3k",
-      "lang": "HTML",
-      "license": "MIT",
-      "trend": "+1.3k total",
-      "tags": []
-    },
-    {
-      "repo": "seeARMS/keystone",
-      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "stars": "1.2k",
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "trend": "+1.2k total",
-      "tags": [
-        "ai-key",
-        "computer-vision",
-        "home-assistant",
-        "homelab",
-        "local-ai"
-      ]
-    },
-    {
       "repo": "HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
-      "stars": "1.1k",
+      "stars": "2.4k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+1.1k total",
+      "trend": "+2.4k total",
       "tags": [
         "agentic-ai",
         "ai-agents",
@@ -71,36 +32,75 @@
       ]
     },
     {
+      "repo": "paipiange/uncensored-nsfw-ai-zh",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "stars": "1.4k",
+      "lang": "HTML",
+      "license": "MIT",
+      "trend": "+1.4k total",
+      "tags": []
+    },
+    {
+      "repo": "seeARMS/keystone",
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "stars": "1.3k",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+1.3k total",
+      "tags": [
+        "ai-key",
+        "ai-port",
+        "computer-vision",
+        "face-recognition",
+        "home-assistant"
+      ]
+    },
+    {
       "repo": "DimitriFourny/vibeOS",
       "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": "790",
+      "stars": "868",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+790 total",
+      "trend": "+868 total",
       "tags": []
     },
     {
       "repo": "sarvarbekabdupattoyev/dictator-win",
-      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-      "stars": "757",
+      "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "stars": "819",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+757 total",
+      "trend": "+819 total",
       "tags": [
+        "agent-memory",
         "ai-agent",
-        "dictation",
-        "telegram",
-        "whisper",
-        "windows"
+        "computer-use",
+        "desktop-automation",
+        "dictation"
+      ]
+    },
+    {
+      "repo": "EL4CTEO/rust-blender-mcp",
+      "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+      "stars": "754",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "trend": "+754 total",
+      "tags": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon"
       ]
     },
     {
       "repo": "l0K1ngg/how-to-train-your-gpt-zh",
       "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": "503",
+      "stars": "560",
       "lang": "Jupyter Notebook",
       "license": "MIT",
-      "trend": "+503 total",
+      "trend": "+560 total",
       "tags": [
         "chinese",
         "deep-learning",
@@ -110,58 +110,52 @@
       ]
     },
     {
-      "repo": "xuliang2024/wechat-notify-agent",
-      "desc": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-      "stars": "492",
-      "lang": "Python",
+      "repo": "liebridunin1973/meshmuse",
+      "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "stars": "423",
+      "lang": "Other",
       "license": "MIT",
-      "trend": "+492 total",
+      "trend": "+423 total",
       "tags": [
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "cursor",
-        "docker"
-      ]
-    },
-    {
-      "repo": "Donglai-Wang/scholar-board",
-      "desc": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
-      "stars": "465",
-      "lang": "TypeScript",
-      "license": "MIT",
-      "trend": "+465 total",
-      "tags": [
-        "ai-agent",
-        "ap-courses",
-        "canvas",
-        "college-admissions",
-        "deepseek"
+        "3d-modeling",
+        "ai-3d",
+        "ai-assistant",
+        "automation",
+        "blender"
       ]
     },
     {
       "repo": "coytx/gora",
       "desc": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
-      "stars": "413",
+      "stars": "419",
       "lang": "TypeScript",
       "license": "AGPL-3.0",
-      "trend": "+413 total",
+      "trend": "+419 total",
       "tags": []
     },
     {
-      "repo": "theNetworkChuck/the-burrow",
-      "desc": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
-      "stars": "317",
-      "lang": "TypeScript",
-      "license": "MIT",
-      "trend": "+317 total",
+      "repo": "aporiafox/AI-Xue",
+      "desc": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+      "stars": "410",
+      "lang": "Typst",
+      "license": "NOASSERTION",
+      "trend": "+410 total",
       "tags": [
-        "bun",
-        "dashboard",
-        "family-portal",
-        "home-assistant",
-        "networkchuck"
+        "ai",
+        "chinese",
+        "education",
+        "high-school",
+        "llm"
       ]
+    },
+    {
+      "repo": "sai2fast/zword",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "stars": "384",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "trend": "+384 total",
+      "tags": []
     }
   ]
 }

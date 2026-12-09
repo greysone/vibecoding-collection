@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-08T23:11:11.498Z",
+  "fetchedAt": "2026-12-09T09:58:35.992Z",
   "repos": [
     {
       "repo": "wrong-nebula/sculta",
       "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "stars": "13.9k",
+      "stars": "14.6k",
       "lang": "Rust",
       "license": "GPL-3.0",
-      "trend": "+13.9k total",
+      "trend": "+14.6k total",
       "tags": [
         "3d",
         "3mf",
@@ -19,10 +19,10 @@
     {
       "repo": "HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
-      "stars": "3.5k",
+      "stars": "3.8k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+3.5k total",
+      "trend": "+3.8k total",
       "tags": [
         "agentic-ai",
         "ai-agents",
@@ -32,45 +32,36 @@
       ]
     },
     {
-      "repo": "paipiange/uncensored-nsfw-ai-zh",
-      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "stars": "1.4k",
-      "lang": "HTML",
-      "license": "MIT",
-      "trend": "+1.4k total",
-      "tags": []
-    },
-    {
-      "repo": "seeARMS/keystone",
-      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
-      "stars": "1.4k",
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "trend": "+1.4k total",
-      "tags": [
-        "ai-key",
-        "ai-port",
-        "computer-vision",
-        "face-recognition",
-        "home-assistant"
-      ]
-    },
-    {
       "repo": "sai2fast/zword",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": "1.2k",
+      "stars": "1.6k",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+1.2k total",
+      "trend": "+1.6k total",
       "tags": []
+    },
+    {
+      "repo": "mrnote-ai/MRNote",
+      "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "stars": "1.2k",
+      "lang": "TypeScript",
+      "license": "AGPL-3.0",
+      "trend": "+1.2k total",
+      "tags": [
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "editor"
+      ]
     },
     {
       "repo": "EL4CTEO/rust-blender-mcp",
       "desc": "Blender MCP, in Rust. 20x faster tool calls.",
-      "stars": "999",
+      "stars": "1.1k",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+999 total",
+      "trend": "+1.1k total",
       "tags": [
         "3d",
         "3d-modeling",
@@ -82,34 +73,19 @@
     {
       "repo": "DimitriFourny/vibeOS",
       "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": "904",
+      "stars": "926",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+904 total",
+      "trend": "+926 total",
       "tags": []
-    },
-    {
-      "repo": "sarvarbekabdupattoyev/dictator-win",
-      "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-      "stars": "818",
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "trend": "+818 total",
-      "tags": [
-        "agent-memory",
-        "ai-agent",
-        "computer-use",
-        "desktop-automation",
-        "dictation"
-      ]
     },
     {
       "repo": "liebridunin1973/meshmuse",
       "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "stars": "775",
+      "stars": "836",
       "lang": "Other",
       "license": "MIT",
-      "trend": "+775 total",
+      "trend": "+836 total",
       "tags": [
         "3d-modeling",
         "ai-3d",
@@ -119,12 +95,27 @@
       ]
     },
     {
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "stars": "820",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+820 total",
+      "tags": [
+        "agent-memory",
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "dictation"
+      ]
+    },
+    {
       "repo": "aporiafox/AI-Xue",
-      "desc": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-      "stars": "699",
+      "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "stars": "753",
       "lang": "Typst",
       "license": "NOASSERTION",
-      "trend": "+699 total",
+      "trend": "+753 total",
       "tags": [
         "ai",
         "chinese",
@@ -136,10 +127,10 @@
     {
       "repo": "onuncapca1973/patchmind-free-api-for-blender",
       "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "stars": "636",
+      "stars": "713",
       "lang": "Other",
       "license": "GPL-3.0",
-      "trend": "+636 total",
+      "trend": "+713 total",
       "tags": [
         "3d-modeling",
         "3d-sculpting",
@@ -149,18 +140,33 @@
       ]
     },
     {
-      "repo": "l0K1ngg/how-to-train-your-gpt-zh",
-      "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "stars": "624",
-      "lang": "Jupyter Notebook",
-      "license": "MIT",
-      "trend": "+624 total",
+      "repo": "NVlabs/nanolize",
+      "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "stars": "606",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+606 total",
       "tags": [
-        "chinese",
-        "deep-learning",
-        "from-scratch",
-        "gpt",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
         "llm"
+      ]
+    },
+    {
+      "repo": "DominikScholz/walzer",
+      "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "stars": "534",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "trend": "+534 total",
+      "tags": [
+        "ai",
+        "audio",
+        "game-audio",
+        "live-coding",
+        "music"
       ]
     }
   ]

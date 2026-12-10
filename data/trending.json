@@ -1,28 +1,13 @@
 {
-  "fetchedAt": "2026-12-09T09:58:35.992Z",
+  "fetchedAt": "2026-12-10T02:29:48.720Z",
   "repos": [
-    {
-      "repo": "wrong-nebula/sculta",
-      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "stars": "14.6k",
-      "lang": "Rust",
-      "license": "GPL-3.0",
-      "trend": "+14.6k total",
-      "tags": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf"
-      ]
-    },
     {
       "repo": "HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
-      "stars": "3.8k",
+      "stars": "4.8k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+3.8k total",
+      "trend": "+4.8k total",
       "tags": [
         "agentic-ai",
         "ai-agents",
@@ -34,34 +19,34 @@
     {
       "repo": "sai2fast/zword",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": "1.6k",
+      "stars": "1.9k",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+1.6k total",
+      "trend": "+1.9k total",
       "tags": []
     },
     {
-      "repo": "mrnote-ai/MRNote",
-      "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-      "stars": "1.2k",
-      "lang": "TypeScript",
-      "license": "AGPL-3.0",
-      "trend": "+1.2k total",
+      "repo": "liebridunin1973/meshmuse",
+      "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "stars": "1.4k",
+      "lang": "Other",
+      "license": "MIT",
+      "trend": "+1.4k total",
       "tags": [
-        "ai",
-        "app",
-        "crdt",
-        "docx",
-        "editor"
+        "3d-modeling",
+        "ai-3d",
+        "ai-assistant",
+        "automation",
+        "blender"
       ]
     },
     {
       "repo": "EL4CTEO/rust-blender-mcp",
       "desc": "Blender MCP, in Rust. 20x faster tool calls.",
-      "stars": "1.1k",
+      "stars": "1.2k",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+1.1k total",
+      "trend": "+1.2k total",
       "tags": [
         "3d",
         "3d-modeling",
@@ -73,34 +58,19 @@
     {
       "repo": "DimitriFourny/vibeOS",
       "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": "926",
+      "stars": "973",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+926 total",
+      "trend": "+973 total",
       "tags": []
-    },
-    {
-      "repo": "liebridunin1973/meshmuse",
-      "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "stars": "836",
-      "lang": "Other",
-      "license": "MIT",
-      "trend": "+836 total",
-      "tags": [
-        "3d-modeling",
-        "ai-3d",
-        "ai-assistant",
-        "automation",
-        "blender"
-      ]
     },
     {
       "repo": "sarvarbekabdupattoyev/dictator-win",
       "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-      "stars": "820",
+      "stars": "821",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+820 total",
+      "trend": "+821 total",
       "tags": [
         "agent-memory",
         "ai-agent",
@@ -112,10 +82,10 @@
     {
       "repo": "aporiafox/AI-Xue",
       "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "stars": "753",
+      "stars": "775",
       "lang": "Typst",
       "license": "NOASSERTION",
-      "trend": "+753 total",
+      "trend": "+775 total",
       "tags": [
         "ai",
         "chinese",
@@ -142,10 +112,10 @@
     {
       "repo": "NVlabs/nanolize",
       "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "stars": "606",
+      "stars": "710",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+606 total",
+      "trend": "+710 total",
       "tags": [
         "ai-agents",
         "claude-code",
@@ -157,16 +127,46 @@
     {
       "repo": "DominikScholz/walzer",
       "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-      "stars": "534",
+      "stars": "648",
       "lang": "TypeScript",
       "license": "MIT",
-      "trend": "+534 total",
+      "trend": "+648 total",
       "tags": [
         "ai",
         "audio",
         "game-audio",
         "live-coding",
         "music"
+      ]
+    },
+    {
+      "repo": "fiendpelicanmarch/OllamaDesktop",
+      "desc": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+      "stars": "592",
+      "lang": "Other",
+      "license": "MIT",
+      "trend": "+592 total",
+      "tags": [
+        "ai",
+        "chatbot",
+        "desktop-app",
+        "llm",
+        "local-llm"
+      ]
+    },
+    {
+      "repo": "swarmbaserecord93/FreqtradeEnhanced",
+      "desc": "Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sample strategies and dry-run mode.",
+      "stars": "587",
+      "lang": "Other",
+      "license": "MIT",
+      "trend": "+587 total",
+      "tags": [
+        "backtesting",
+        "cryptocurrency",
+        "freqai",
+        "freqtrade",
+        "machine-learning"
       ]
     }
   ]

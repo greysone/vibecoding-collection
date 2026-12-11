@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-10T02:29:48.720Z",
+  "fetchedAt": "2026-12-11T05:23:49.967Z",
   "repos": [
     {
       "repo": "HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
-      "stars": "4.8k",
+      "stars": "5.9k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+4.8k total",
+      "trend": "+5.9k total",
       "tags": [
         "agentic-ai",
         "ai-agents",
@@ -17,13 +17,43 @@
       ]
     },
     {
+      "repo": "Covex-Code/covex-neuron",
+      "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "stars": "3.0k",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "trend": "+3.0k total",
+      "tags": [
+        "aws-trainium",
+        "llm-inference",
+        "mixture-of-experts",
+        "neuron-sdk",
+        "nki"
+      ]
+    },
+    {
       "repo": "sai2fast/zword",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": "1.9k",
+      "stars": "2.3k",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+1.9k total",
+      "trend": "+2.3k total",
       "tags": []
+    },
+    {
+      "repo": "51bodila/all-uncensored-ai",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": "2.1k",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+2.1k total",
+      "tags": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai"
+      ]
     },
     {
       "repo": "liebridunin1973/meshmuse",
@@ -41,81 +71,21 @@
       ]
     },
     {
-      "repo": "EL4CTEO/rust-blender-mcp",
-      "desc": "Blender MCP, in Rust. 20x faster tool calls.",
-      "stars": "1.2k",
-      "lang": "Rust",
-      "license": "Apache-2.0",
-      "trend": "+1.2k total",
-      "tags": [
-        "3d",
-        "3d-modeling",
-        "ai-agents",
-        "blender",
-        "blender-addon"
-      ]
-    },
-    {
       "repo": "DimitriFourny/vibeOS",
       "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": "973",
+      "stars": "995",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+973 total",
+      "trend": "+995 total",
       "tags": []
-    },
-    {
-      "repo": "sarvarbekabdupattoyev/dictator-win",
-      "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-      "stars": "821",
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "trend": "+821 total",
-      "tags": [
-        "agent-memory",
-        "ai-agent",
-        "computer-use",
-        "desktop-automation",
-        "dictation"
-      ]
-    },
-    {
-      "repo": "aporiafox/AI-Xue",
-      "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "stars": "775",
-      "lang": "Typst",
-      "license": "NOASSERTION",
-      "trend": "+775 total",
-      "tags": [
-        "ai",
-        "chinese",
-        "education",
-        "high-school",
-        "llm"
-      ]
-    },
-    {
-      "repo": "onuncapca1973/patchmind-free-api-for-blender",
-      "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "stars": "713",
-      "lang": "Other",
-      "license": "GPL-3.0",
-      "trend": "+713 total",
-      "tags": [
-        "3d-modeling",
-        "3d-sculpting",
-        "ai",
-        "ai-materials",
-        "ai-texturing"
-      ]
     },
     {
       "repo": "NVlabs/nanolize",
       "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "stars": "710",
+      "stars": "897",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+710 total",
+      "trend": "+897 total",
       "tags": [
         "ai-agents",
         "claude-code",
@@ -125,12 +95,57 @@
       ]
     },
     {
+      "repo": "aporiafox/AI-Xue",
+      "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "stars": "817",
+      "lang": "Typst",
+      "license": "NOASSERTION",
+      "trend": "+817 total",
+      "tags": [
+        "ai",
+        "chinese",
+        "education",
+        "high-school",
+        "llm"
+      ]
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "stars": "754",
+      "lang": "Rust",
+      "license": "MIT",
+      "trend": "+754 total",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli"
+      ]
+    },
+    {
+      "repo": "onuncapca1973/patchmind-free-api-for-blender",
+      "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "stars": "715",
+      "lang": "Other",
+      "license": "GPL-3.0",
+      "trend": "+715 total",
+      "tags": [
+        "3d-modeling",
+        "3d-sculpting",
+        "ai",
+        "ai-materials",
+        "ai-texturing"
+      ]
+    },
+    {
       "repo": "DominikScholz/walzer",
       "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-      "stars": "648",
+      "stars": "694",
       "lang": "TypeScript",
       "license": "MIT",
-      "trend": "+648 total",
+      "trend": "+694 total",
       "tags": [
         "ai",
         "audio",
@@ -140,34 +155,13 @@
       ]
     },
     {
-      "repo": "fiendpelicanmarch/OllamaDesktop",
-      "desc": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
-      "stars": "592",
-      "lang": "Other",
+      "repo": "maobao-ai/banana3-25d-parallax",
+      "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "stars": "604",
+      "lang": "Python",
       "license": "MIT",
-      "trend": "+592 total",
-      "tags": [
-        "ai",
-        "chatbot",
-        "desktop-app",
-        "llm",
-        "local-llm"
-      ]
-    },
-    {
-      "repo": "swarmbaserecord93/FreqtradeEnhanced",
-      "desc": "Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sample strategies and dry-run mode.",
-      "stars": "587",
-      "lang": "Other",
-      "license": "MIT",
-      "trend": "+587 total",
-      "tags": [
-        "backtesting",
-        "cryptocurrency",
-        "freqai",
-        "freqtrade",
-        "machine-learning"
-      ]
+      "trend": "+604 total",
+      "tags": []
     }
   ]
 }

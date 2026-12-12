@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-11T05:23:49.967Z",
+  "fetchedAt": "2026-12-12T05:15:05.238Z",
   "repos": [
     {
       "repo": "HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
-      "stars": "5.9k",
+      "stars": "6.3k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+5.9k total",
+      "trend": "+6.3k total",
       "tags": [
         "agentic-ai",
         "ai-agents",
@@ -17,12 +17,27 @@
       ]
     },
     {
+      "repo": "51bodila/all-uncensored-ai",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": "5.2k",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+5.2k total",
+      "tags": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai"
+      ]
+    },
+    {
       "repo": "Covex-Code/covex-neuron",
       "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "stars": "3.0k",
+      "stars": "3.4k",
       "lang": "Python",
       "license": "Apache-2.0",
-      "trend": "+3.0k total",
+      "trend": "+3.4k total",
       "tags": [
         "aws-trainium",
         "llm-inference",
@@ -34,25 +49,22 @@
     {
       "repo": "sai2fast/zword",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": "2.3k",
+      "stars": "2.5k",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+2.3k total",
+      "trend": "+2.5k total",
       "tags": []
     },
     {
-      "repo": "51bodila/all-uncensored-ai",
-      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "repo": "RitOnchain/awesome-free-ai-apis",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "stars": "2.1k",
       "lang": "Python",
-      "license": "MIT",
+      "license": "NOASSERTION",
       "trend": "+2.1k total",
       "tags": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai"
+        "awesome-list",
+        "free-llm-api"
       ]
     },
     {
@@ -71,57 +83,42 @@
       ]
     },
     {
-      "repo": "DimitriFourny/vibeOS",
-      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "stars": "995",
-      "lang": "Rust",
-      "license": "MIT",
-      "trend": "+995 total",
-      "tags": []
-    },
-    {
-      "repo": "NVlabs/nanolize",
-      "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "stars": "897",
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "trend": "+897 total",
-      "tags": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "llm"
-      ]
-    },
-    {
-      "repo": "aporiafox/AI-Xue",
-      "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "stars": "817",
-      "lang": "Typst",
-      "license": "NOASSERTION",
-      "trend": "+817 total",
-      "tags": [
-        "ai",
-        "chinese",
-        "education",
-        "high-school",
-        "llm"
-      ]
-    },
-    {
       "repo": "erkamyaman/sleepytoken",
       "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": "754",
+      "stars": "960",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+754 total",
+      "trend": "+960 total",
       "tags": [
         "ai",
         "ai-agents",
         "automation",
         "claude-code",
         "cli"
+      ]
+    },
+    {
+      "repo": "maobao-ai/banana3-25d-parallax",
+      "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "stars": "934",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+934 total",
+      "tags": []
+    },
+    {
+      "repo": "DominikScholz/walzer",
+      "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "stars": "722",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "trend": "+722 total",
+      "tags": [
+        "ai",
+        "audio",
+        "game-audio",
+        "live-coding",
+        "music"
       ]
     },
     {
@@ -140,27 +137,27 @@
       ]
     },
     {
-      "repo": "DominikScholz/walzer",
-      "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-      "stars": "694",
+      "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+      "desc": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+      "stars": "504",
       "lang": "TypeScript",
-      "license": "MIT",
-      "trend": "+694 total",
+      "license": "NOASSERTION",
+      "trend": "+504 total",
       "tags": [
-        "ai",
-        "audio",
-        "game-audio",
-        "live-coding",
-        "music"
+        "claude-code",
+        "codex",
+        "remotion",
+        "skills",
+        "video-editing"
       ]
     },
     {
-      "repo": "maobao-ai/banana3-25d-parallax",
-      "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-      "stars": "604",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+604 total",
+      "repo": "coytx/gora",
+      "desc": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+      "stars": "499",
+      "lang": "TypeScript",
+      "license": "AGPL-3.0",
+      "trend": "+499 total",
       "tags": []
     }
   ]

@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-12T05:15:05.238Z",
+  "fetchedAt": "2026-12-13T03:58:45.929Z",
   "repos": [
     {
       "repo": "HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
-      "stars": "6.3k",
+      "stars": "6.6k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+6.3k total",
+      "trend": "+6.6k total",
       "tags": [
         "agentic-ai",
         "ai-agents",
@@ -19,10 +19,10 @@
     {
       "repo": "51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": "5.2k",
+      "stars": "5.9k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+5.2k total",
+      "trend": "+5.9k total",
       "tags": [
         "abliterated",
         "cli",
@@ -32,36 +32,21 @@
       ]
     },
     {
-      "repo": "Covex-Code/covex-neuron",
-      "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "stars": "3.4k",
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "trend": "+3.4k total",
-      "tags": [
-        "aws-trainium",
-        "llm-inference",
-        "mixture-of-experts",
-        "neuron-sdk",
-        "nki"
-      ]
-    },
-    {
       "repo": "sai2fast/zword",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": "2.5k",
+      "stars": "2.7k",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+2.5k total",
+      "trend": "+2.7k total",
       "tags": []
     },
     {
       "repo": "RitOnchain/awesome-free-ai-apis",
       "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "stars": "2.1k",
+      "stars": "2.6k",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+2.1k total",
+      "trend": "+2.6k total",
       "tags": [
         "awesome-list",
         "free-llm-api"
@@ -85,10 +70,10 @@
     {
       "repo": "erkamyaman/sleepytoken",
       "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": "960",
+      "stars": "1.1k",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+960 total",
+      "trend": "+1.1k total",
       "tags": [
         "ai",
         "ai-agents",
@@ -100,19 +85,34 @@
     {
       "repo": "maobao-ai/banana3-25d-parallax",
       "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-      "stars": "934",
+      "stars": "1.0k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+934 total",
+      "trend": "+1.0k total",
       "tags": []
+    },
+    {
+      "repo": "51bodila/awesome-chatgpt-trading",
+      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "stars": "884",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+884 total",
+      "tags": [
+        "ai-trading",
+        "algorithmic-trading",
+        "alpaca",
+        "backtesting",
+        "chatgpt"
+      ]
     },
     {
       "repo": "DominikScholz/walzer",
       "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-      "stars": "722",
+      "stars": "753",
       "lang": "TypeScript",
       "license": "MIT",
-      "trend": "+722 total",
+      "trend": "+753 total",
       "tags": [
         "ai",
         "audio",
@@ -124,10 +124,10 @@
     {
       "repo": "onuncapca1973/patchmind-free-api-for-blender",
       "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "stars": "715",
+      "stars": "716",
       "lang": "Other",
       "license": "GPL-3.0",
-      "trend": "+715 total",
+      "trend": "+716 total",
       "tags": [
         "3d-modeling",
         "3d-sculpting",
@@ -137,28 +137,34 @@
       ]
     },
     {
-      "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
-      "desc": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
-      "stars": "504",
-      "lang": "TypeScript",
-      "license": "NOASSERTION",
-      "trend": "+504 total",
+      "repo": "mingzi206-gh/GemBridge",
+      "desc": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+      "stars": "490",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+490 total",
       "tags": [
-        "claude-code",
-        "codex",
-        "remotion",
-        "skills",
-        "video-editing"
+        "ai-agents",
+        "antigravity",
+        "developer-tools",
+        "gemini",
+        "mcp"
       ]
     },
     {
-      "repo": "coytx/gora",
-      "desc": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
-      "stars": "499",
-      "lang": "TypeScript",
-      "license": "AGPL-3.0",
-      "trend": "+499 total",
-      "tags": []
+      "repo": "gogoymh/ontology-anything",
+      "desc": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "stars": "399",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "trend": "+399 total",
+      "tags": [
+        "ai-agents",
+        "entity-extraction",
+        "grpc",
+        "information-extraction",
+        "json-ld"
+      ]
     }
   ]
 }

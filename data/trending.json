@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-14T03:22:46.617Z",
+  "fetchedAt": "2026-12-15T09:34:59.841Z",
   "repos": [
     {
       "repo": "51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": "6.3k",
+      "stars": "6.8k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+6.3k total",
+      "trend": "+6.8k total",
       "tags": [
         "abliterated",
         "cli",
@@ -17,48 +17,24 @@
       ]
     },
     {
-      "repo": "sai2fast/zword",
-      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": "2.8k",
-      "lang": "Rust",
-      "license": "Apache-2.0",
-      "trend": "+2.8k total",
-      "tags": []
-    },
-    {
       "repo": "RitOnchain/awesome-free-ai-apis",
       "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "stars": "2.7k",
+      "stars": "2.9k",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+2.7k total",
+      "trend": "+2.9k total",
       "tags": [
         "awesome-list",
         "free-llm-api"
       ]
     },
     {
-      "repo": "liebridunin1973/meshmuse",
-      "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "stars": "1.4k",
-      "lang": "Other",
-      "license": "MIT",
-      "trend": "+1.4k total",
-      "tags": [
-        "3d-modeling",
-        "ai-3d",
-        "ai-assistant",
-        "automation",
-        "blender"
-      ]
-    },
-    {
       "repo": "erkamyaman/sleepytoken",
       "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": "1.2k",
+      "stars": "1.6k",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+1.2k total",
+      "trend": "+1.6k total",
       "tags": [
         "ai",
         "ai-agents",
@@ -68,57 +44,12 @@
       ]
     },
     {
-      "repo": "maobao-ai/banana3-25d-parallax",
-      "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "repo": "mikutyan4/P-Accept",
+      "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
       "stars": "1.1k",
       "lang": "Python",
       "license": "MIT",
       "trend": "+1.1k total",
-      "tags": [
-        "2-5d",
-        "agent-skills",
-        "ai-video",
-        "antigravity",
-        "ffmpeg"
-      ]
-    },
-    {
-      "repo": "51bodila/awesome-chatgpt-trading",
-      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-      "stars": "997",
-      "lang": "Python",
-      "license": "NOASSERTION",
-      "trend": "+997 total",
-      "tags": [
-        "ai-trading",
-        "algorithmic-trading",
-        "alpaca",
-        "backtesting",
-        "chatgpt"
-      ]
-    },
-    {
-      "repo": "DominikScholz/walzer",
-      "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-      "stars": "788",
-      "lang": "TypeScript",
-      "license": "MIT",
-      "trend": "+788 total",
-      "tags": [
-        "ai",
-        "audio",
-        "game-audio",
-        "live-coding",
-        "music"
-      ]
-    },
-    {
-      "repo": "mikutyan4/P-Accept",
-      "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-      "stars": "748",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+748 total",
       "tags": [
         "academic-writing",
         "agent-skill",
@@ -128,37 +59,112 @@
       ]
     },
     {
-      "repo": "onuncapca1973/patchmind-free-api-for-blender",
-      "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "stars": "716",
-      "lang": "Other",
-      "license": "GPL-3.0",
-      "trend": "+716 total",
+      "repo": "51bodila/awesome-chatgpt-trading",
+      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "stars": "1.1k",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+1.1k total",
       "tags": [
-        "3d-modeling",
-        "3d-sculpting",
-        "ai",
-        "ai-materials",
-        "ai-texturing"
+        "ai-trading",
+        "algorithmic-trading",
+        "alpaca",
+        "backtesting",
+        "chatgpt"
+      ]
+    },
+    {
+      "repo": "walidboulanouar/freefall",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": "951",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+951 total",
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm"
       ]
     },
     {
       "repo": "zhenbai123/GPT-code-video-skills",
       "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "stars": "483",
+      "stars": "851",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+483 total",
+      "trend": "+851 total",
       "tags": []
     },
     {
+      "repo": "xsser/agx",
+      "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "stars": "574",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+574 total",
+      "tags": [
+        "antigravity",
+        "cli",
+        "gemini",
+        "mcp-server",
+        "subagents"
+      ]
+    },
+    {
       "repo": "lmdk321321/AI-API-Gateway-Rankings",
-      "desc": "Compare AI API gateways worldwide by pricing and overall value.",
-      "stars": "401",
+      "desc": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
+      "stars": "571",
       "lang": "HTML",
       "license": "Other",
-      "trend": "+401 total",
+      "trend": "+571 total",
       "tags": []
+    },
+    {
+      "repo": "future-agi/omega",
+      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "stars": "500",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "trend": "+500 total",
+      "tags": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent"
+      ]
+    },
+    {
+      "repo": "ThinkOffApp/tensorfold-iphone",
+      "desc": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+      "stars": "412",
+      "lang": "Swift",
+      "license": "AGPL-3.0",
+      "trend": "+412 total",
+      "tags": [
+        "apple-silicon",
+        "ios",
+        "iphone",
+        "llm",
+        "local-llm"
+      ]
+    },
+    {
+      "repo": "Jonnyhlkw/muse-xkit",
+      "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+      "stars": "377",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+377 total",
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "claude",
+        "cli",
+        "mit"
+      ]
     }
   ]
 }

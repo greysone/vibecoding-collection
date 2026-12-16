@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-16T05:37:44.199Z",
+  "fetchedAt": "2026-12-16T20:49:58.534Z",
   "repos": [
     {
       "repo": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": "9.5k",
+      "stars": "17.5k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+9.5k total",
+      "trend": "+17.5k total",
       "tags": [
         "ai-agent",
         "claude",
@@ -19,10 +19,10 @@
     {
       "repo": "51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": "7.0k",
+      "stars": "7.1k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+7.0k total",
+      "trend": "+7.1k total",
       "tags": [
         "abliterated",
         "cli",
@@ -44,6 +44,21 @@
       ]
     },
     {
+      "repo": "future-agi/omega",
+      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "stars": "1.4k",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "trend": "+1.4k total",
+      "tags": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent"
+      ]
+    },
+    {
       "repo": "51bodila/awesome-chatgpt-trading",
       "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
       "stars": "1.1k",
@@ -61,34 +76,28 @@
     {
       "repo": "zhenbai123/GPT-code-video-skills",
       "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "stars": "964",
+      "stars": "1.0k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+964 total",
+      "trend": "+1.0k total",
       "tags": []
     },
     {
-      "repo": "future-agi/omega",
-      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "stars": "961",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+961 total",
-      "tags": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent"
-      ]
+      "repo": "lmdk321321/AI-API-Gateway-Rankings",
+      "desc": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
+      "stars": "716",
+      "lang": "HTML",
+      "license": "Other",
+      "trend": "+716 total",
+      "tags": []
     },
     {
       "repo": "xsser/agx",
       "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "stars": "670",
+      "stars": "692",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+670 total",
+      "trend": "+692 total",
       "tags": [
         "antigravity",
         "cli",
@@ -98,21 +107,12 @@
       ]
     },
     {
-      "repo": "lmdk321321/AI-API-Gateway-Rankings",
-      "desc": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
-      "stars": "641",
-      "lang": "HTML",
-      "license": "Other",
-      "trend": "+641 total",
-      "tags": []
-    },
-    {
       "repo": "ds-kimi/keytremor",
       "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "stars": "535",
+      "stars": "604",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+535 total",
+      "trend": "+604 total",
       "tags": [
         "accelerometer",
         "apple-silicon",
@@ -122,23 +122,12 @@
       ]
     },
     {
-      "repo": "RitOnchain/awesome-free-fable",
-      "desc": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
-      "stars": "425",
-      "lang": "Python",
-      "license": "NOASSERTION",
-      "trend": "+425 total",
-      "tags": [
-        "open-source-ai"
-      ]
-    },
-    {
       "repo": "HyunSeob/droidpod",
       "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-      "stars": "397",
+      "stars": "450",
       "lang": "Java",
       "license": "MIT",
-      "trend": "+397 total",
+      "trend": "+450 total",
       "tags": [
         "accessibility",
         "ai-agent",
@@ -148,12 +137,23 @@
       ]
     },
     {
+      "repo": "RitOnchain/awesome-free-fable",
+      "desc": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+      "stars": "437",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+437 total",
+      "tags": [
+        "open-source-ai"
+      ]
+    },
+    {
       "repo": "Jonnyhlkw/muse-xkit",
       "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-      "stars": "381",
+      "stars": "397",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+381 total",
+      "trend": "+397 total",
       "tags": [
         "agent-skills",
         "ai-agent",

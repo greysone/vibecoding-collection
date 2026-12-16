@@ -1,13 +1,28 @@
 {
-  "fetchedAt": "2026-12-15T09:34:59.841Z",
+  "fetchedAt": "2026-12-16T05:37:44.199Z",
   "repos": [
+    {
+      "repo": "walidboulanouar/freefall",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": "9.5k",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+9.5k total",
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm"
+      ]
+    },
     {
       "repo": "51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": "6.8k",
+      "stars": "7.0k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+6.8k total",
+      "trend": "+7.0k total",
       "tags": [
         "abliterated",
         "cli",
@@ -19,43 +34,13 @@
     {
       "repo": "RitOnchain/awesome-free-ai-apis",
       "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "stars": "2.9k",
+      "stars": "3.0k",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+2.9k total",
+      "trend": "+3.0k total",
       "tags": [
         "awesome-list",
         "free-llm-api"
-      ]
-    },
-    {
-      "repo": "erkamyaman/sleepytoken",
-      "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": "1.6k",
-      "lang": "Rust",
-      "license": "MIT",
-      "trend": "+1.6k total",
-      "tags": [
-        "ai",
-        "ai-agents",
-        "automation",
-        "claude-code",
-        "cli"
-      ]
-    },
-    {
-      "repo": "mikutyan4/P-Accept",
-      "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-      "stars": "1.1k",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+1.1k total",
-      "tags": [
-        "academic-writing",
-        "agent-skill",
-        "calibration",
-        "iclr",
-        "llm-evaluation"
       ]
     },
     {
@@ -74,36 +59,36 @@
       ]
     },
     {
-      "repo": "walidboulanouar/freefall",
-      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": "951",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+951 total",
-      "tags": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "gemini",
-        "llm"
-      ]
-    },
-    {
       "repo": "zhenbai123/GPT-code-video-skills",
       "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "stars": "851",
+      "stars": "964",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+851 total",
+      "trend": "+964 total",
       "tags": []
+    },
+    {
+      "repo": "future-agi/omega",
+      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "stars": "961",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "trend": "+961 total",
+      "tags": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent"
+      ]
     },
     {
       "repo": "xsser/agx",
       "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "stars": "574",
+      "stars": "670",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+574 total",
+      "trend": "+670 total",
       "tags": [
         "antigravity",
         "cli",
@@ -115,49 +100,60 @@
     {
       "repo": "lmdk321321/AI-API-Gateway-Rankings",
       "desc": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
-      "stars": "571",
+      "stars": "641",
       "lang": "HTML",
       "license": "Other",
-      "trend": "+571 total",
+      "trend": "+641 total",
       "tags": []
     },
     {
-      "repo": "future-agi/omega",
-      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "stars": "500",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+500 total",
+      "repo": "ds-kimi/keytremor",
+      "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "stars": "535",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+535 total",
       "tags": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent"
+        "accelerometer",
+        "apple-silicon",
+        "gyroscope",
+        "keystroke-inference",
+        "macbook"
       ]
     },
     {
-      "repo": "ThinkOffApp/tensorfold-iphone",
-      "desc": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-      "stars": "412",
-      "lang": "Swift",
-      "license": "AGPL-3.0",
-      "trend": "+412 total",
+      "repo": "RitOnchain/awesome-free-fable",
+      "desc": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+      "stars": "425",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+425 total",
       "tags": [
-        "apple-silicon",
-        "ios",
-        "iphone",
-        "llm",
-        "local-llm"
+        "open-source-ai"
+      ]
+    },
+    {
+      "repo": "HyunSeob/droidpod",
+      "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "stars": "397",
+      "lang": "Java",
+      "license": "MIT",
+      "trend": "+397 total",
+      "tags": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "android",
+        "android-automation"
       ]
     },
     {
       "repo": "Jonnyhlkw/muse-xkit",
       "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-      "stars": "377",
+      "stars": "381",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+377 total",
+      "trend": "+381 total",
       "tags": [
         "agent-skills",
         "ai-agent",

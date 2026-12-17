@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-16T20:49:58.534Z",
+  "fetchedAt": "2026-12-17T04:52:11.135Z",
   "repos": [
     {
       "repo": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": "17.5k",
+      "stars": "20.1k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+17.5k total",
+      "trend": "+20.1k total",
       "tags": [
         "ai-agent",
         "claude",
         "computer-use",
-        "gemini",
-        "llm"
+        "desktop-agent",
+        "gemini"
       ]
     },
     {
       "repo": "51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": "7.1k",
+      "stars": "7.2k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+7.1k total",
+      "trend": "+7.2k total",
       "tags": [
         "abliterated",
         "cli",
@@ -46,10 +46,10 @@
     {
       "repo": "future-agi/omega",
       "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "stars": "1.4k",
+      "stars": "1.5k",
       "lang": "TypeScript",
       "license": "Apache-2.0",
-      "trend": "+1.4k total",
+      "trend": "+1.5k total",
       "tags": [
         "agent-framework",
         "ai-agents",
@@ -61,10 +61,10 @@
     {
       "repo": "51bodila/awesome-chatgpt-trading",
       "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-      "stars": "1.1k",
+      "stars": "1.2k",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+1.1k total",
+      "trend": "+1.2k total",
       "tags": [
         "ai-trading",
         "algorithmic-trading",
@@ -85,19 +85,19 @@
     {
       "repo": "lmdk321321/AI-API-Gateway-Rankings",
       "desc": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
-      "stars": "716",
+      "stars": "738",
       "lang": "HTML",
       "license": "Other",
-      "trend": "+716 total",
+      "trend": "+738 total",
       "tags": []
     },
     {
       "repo": "xsser/agx",
       "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "stars": "692",
+      "stars": "706",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+692 total",
+      "trend": "+706 total",
       "tags": [
         "antigravity",
         "cli",
@@ -109,10 +109,10 @@
     {
       "repo": "ds-kimi/keytremor",
       "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "stars": "604",
+      "stars": "633",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+604 total",
+      "trend": "+633 total",
       "tags": [
         "accelerometer",
         "apple-silicon",
@@ -122,12 +122,21 @@
       ]
     },
     {
+      "repo": "SirilLM/siri-llm",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "stars": "526",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "trend": "+526 total",
+      "tags": []
+    },
+    {
       "repo": "HyunSeob/droidpod",
       "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-      "stars": "450",
+      "stars": "471",
       "lang": "Java",
       "license": "MIT",
-      "trend": "+450 total",
+      "trend": "+471 total",
       "tags": [
         "accessibility",
         "ai-agent",
@@ -139,27 +148,12 @@
     {
       "repo": "RitOnchain/awesome-free-fable",
       "desc": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
-      "stars": "437",
+      "stars": "440",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+437 total",
+      "trend": "+440 total",
       "tags": [
         "open-source-ai"
-      ]
-    },
-    {
-      "repo": "Jonnyhlkw/muse-xkit",
-      "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-      "stars": "397",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+397 total",
-      "tags": [
-        "agent-skills",
-        "ai-agent",
-        "claude",
-        "cli",
-        "mit"
       ]
     }
   ]

@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-18T04:12:03.928Z",
+  "fetchedAt": "2026-12-18T17:26:53.916Z",
   "repos": [
     {
       "repo": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": "26.7k",
+      "stars": "29.7k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+26.7k total",
+      "trend": "+29.7k total",
       "tags": [
         "ai-agent",
         "claude",
@@ -19,10 +19,10 @@
     {
       "repo": "SirilLM/siri-llm",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "stars": "1.7k",
+      "stars": "2.0k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+1.7k total",
+      "trend": "+2.0k total",
       "tags": []
     },
     {
@@ -52,19 +52,34 @@
     {
       "repo": "lmdk321321/AI-API-Gateway-Rankings",
       "desc": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
-      "stars": "836",
+      "stars": "864",
       "lang": "HTML",
       "license": "Other",
-      "trend": "+836 total",
+      "trend": "+864 total",
       "tags": []
+    },
+    {
+      "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "desc": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+      "stars": "853",
+      "lang": "Other",
+      "license": "Other",
+      "trend": "+853 total",
+      "tags": [
+        "ai-animation-generator",
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa"
+      ]
     },
     {
       "repo": "xsser/agx",
       "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "stars": "742",
+      "stars": "754",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+742 total",
+      "trend": "+754 total",
       "tags": [
         "antigravity",
         "cli",
@@ -74,12 +89,27 @@
       ]
     },
     {
+      "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+      "desc": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+      "stars": "751",
+      "lang": "Other",
+      "license": "Other",
+      "trend": "+751 total",
+      "tags": [
+        "9anime",
+        "ai-futa-generator",
+        "ai-girfriend-call",
+        "ai-waifu",
+        "aigirl"
+      ]
+    },
+    {
       "repo": "ds-kimi/keytremor",
       "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "stars": "698",
+      "stars": "722",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+698 total",
+      "trend": "+722 total",
       "tags": [
         "accelerometer",
         "apple-silicon",
@@ -89,12 +119,23 @@
       ]
     },
     {
+      "repo": "IA-pour-adultes/ai-best-video-tool",
+      "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "stars": "661",
+      "lang": "Other",
+      "license": "Other",
+      "trend": "+661 total",
+      "tags": [
+        "uncensored-ai-image-video-generator"
+      ]
+    },
+    {
       "repo": "museaigen/awesome-muse-prompts",
       "desc": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
-      "stars": "531",
+      "stars": "653",
       "lang": "Other",
       "license": "MIT",
-      "trend": "+531 total",
+      "trend": "+653 total",
       "tags": [
         "ai-image-prompts",
         "ai-video-prompts",
@@ -104,59 +145,18 @@
       ]
     },
     {
-      "repo": "arkanapatrick/AI-Waifu-Generator",
-      "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-      "stars": "502",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+502 total",
-      "tags": [
-        "ai-chatbot",
-        "ai-chatbots",
-        "anime-api",
-        "anime-dl",
-        "anime-kai"
-      ]
-    },
-    {
-      "repo": "anbianpatrick/AI-Manga-Girl-Generator",
-      "desc": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.com/ss",
-      "stars": "495",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+495 total",
-      "tags": [
-        "9anime",
-        "ai-chatbot",
-        "anime-dl",
-        "anime-sama-fr",
-        "animebot"
-      ]
-    },
-    {
       "repo": "huizhi-ai/AI-IAM",
       "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "stars": "466",
+      "stars": "604",
       "lang": "Java",
       "license": "MIT",
-      "trend": "+466 total",
+      "trend": "+604 total",
       "tags": [
         "ai-agent",
         "apisix",
         "iam",
         "litellm",
         "mcp"
-      ]
-    },
-    {
-      "repo": "RitOnchain/awesome-free-fable",
-      "desc": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
-      "stars": "441",
-      "lang": "Python",
-      "license": "NOASSERTION",
-      "trend": "+441 total",
-      "tags": [
-        "open-source-ai"
       ]
     }
   ]

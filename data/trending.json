@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-17T17:42:28.351Z",
+  "fetchedAt": "2026-12-18T04:12:03.928Z",
   "repos": [
     {
       "repo": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": "24.5k",
+      "stars": "26.7k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+24.5k total",
+      "trend": "+26.7k total",
       "tags": [
         "ai-agent",
         "claude",
@@ -17,54 +17,12 @@
       ]
     },
     {
-      "repo": "51bodila/all-uncensored-ai",
-      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": "7.3k",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+7.3k total",
-      "tags": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai"
-      ]
-    },
-    {
-      "repo": "RitOnchain/awesome-free-ai-apis",
-      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "stars": "3.1k",
-      "lang": "Python",
-      "license": "NOASSERTION",
-      "trend": "+3.1k total",
-      "tags": [
-        "awesome-list",
-        "free-llm-api"
-      ]
-    },
-    {
-      "repo": "future-agi/omega",
-      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "stars": "1.8k",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+1.8k total",
-      "tags": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent"
-      ]
-    },
-    {
       "repo": "SirilLM/siri-llm",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "stars": "1.4k",
+      "stars": "1.7k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+1.4k total",
+      "trend": "+1.7k total",
       "tags": []
     },
     {
@@ -94,19 +52,19 @@
     {
       "repo": "lmdk321321/AI-API-Gateway-Rankings",
       "desc": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
-      "stars": "810",
+      "stars": "836",
       "lang": "HTML",
       "license": "Other",
-      "trend": "+810 total",
+      "trend": "+836 total",
       "tags": []
     },
     {
       "repo": "xsser/agx",
       "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "stars": "732",
+      "stars": "742",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+732 total",
+      "trend": "+742 total",
       "tags": [
         "antigravity",
         "cli",
@@ -118,10 +76,10 @@
     {
       "repo": "ds-kimi/keytremor",
       "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "stars": "678",
+      "stars": "698",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+678 total",
+      "trend": "+698 total",
       "tags": [
         "accelerometer",
         "apple-silicon",
@@ -131,33 +89,74 @@
       ]
     },
     {
-      "repo": "HyunSeob/droidpod",
-      "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-      "stars": "515",
-      "lang": "Java",
+      "repo": "museaigen/awesome-muse-prompts",
+      "desc": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+      "stars": "531",
+      "lang": "Other",
       "license": "MIT",
-      "trend": "+515 total",
+      "trend": "+531 total",
       "tags": [
-        "accessibility",
-        "ai-agent",
-        "ai-agents",
-        "android",
-        "android-automation"
+        "ai-image-prompts",
+        "ai-video-prompts",
+        "awesome-list",
+        "muse-ai",
+        "muse-image"
       ]
     },
     {
-      "repo": "Jonnyhlkw/muse-xkit",
-      "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-      "stars": "477",
+      "repo": "arkanapatrick/AI-Waifu-Generator",
+      "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "stars": "502",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+477 total",
+      "trend": "+502 total",
       "tags": [
-        "agent-skills",
+        "ai-chatbot",
+        "ai-chatbots",
+        "anime-api",
+        "anime-dl",
+        "anime-kai"
+      ]
+    },
+    {
+      "repo": "anbianpatrick/AI-Manga-Girl-Generator",
+      "desc": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.com/ss",
+      "stars": "495",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+495 total",
+      "tags": [
+        "9anime",
+        "ai-chatbot",
+        "anime-dl",
+        "anime-sama-fr",
+        "animebot"
+      ]
+    },
+    {
+      "repo": "huizhi-ai/AI-IAM",
+      "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "stars": "466",
+      "lang": "Java",
+      "license": "MIT",
+      "trend": "+466 total",
+      "tags": [
         "ai-agent",
-        "claude",
-        "cli",
-        "mit"
+        "apisix",
+        "iam",
+        "litellm",
+        "mcp"
+      ]
+    },
+    {
+      "repo": "RitOnchain/awesome-free-fable",
+      "desc": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+      "stars": "441",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+441 total",
+      "tags": [
+        "open-source-ai"
       ]
     }
   ]

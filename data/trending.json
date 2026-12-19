@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-19T04:06:00.218Z",
+  "fetchedAt": "2026-12-19T16:36:13.295Z",
   "repos": [
     {
       "repo": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": "31.1k",
+      "stars": "33.0k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+31.1k total",
+      "trend": "+33.0k total",
       "tags": [
         "ai-agent",
         "claude",
@@ -19,28 +19,19 @@
     {
       "repo": "SirilLM/siri-llm",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "stars": "2.1k",
+      "stars": "2.2k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+2.1k total",
-      "tags": []
-    },
-    {
-      "repo": "zhenbai123/GPT-code-video-skills",
-      "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "stars": "1.1k",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+1.1k total",
+      "trend": "+2.2k total",
       "tags": []
     },
     {
       "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
       "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-      "stars": "960",
+      "stars": "1.4k",
       "lang": "Other",
       "license": "Other",
-      "trend": "+960 total",
+      "trend": "+1.4k total",
       "tags": [
         "adult-api",
         "ai-image-generator-free",
@@ -50,12 +41,32 @@
       ]
     },
     {
+      "repo": "zhenbai123/GPT-code-video-skills",
+      "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "stars": "1.2k",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+1.2k total",
+      "tags": []
+    },
+    {
+      "repo": "IA-pour-adultes/ai-best-video-tool",
+      "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "stars": "997",
+      "lang": "Other",
+      "license": "Other",
+      "trend": "+997 total",
+      "tags": [
+        "uncensored-ai-image-video-generator"
+      ]
+    },
+    {
       "repo": "huizhi-ai/AI-IAM",
       "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "stars": "766",
+      "stars": "818",
       "lang": "Java",
       "license": "MIT",
-      "trend": "+766 total",
+      "trend": "+818 total",
       "tags": [
         "ai-agent",
         "apisix",
@@ -67,10 +78,10 @@
     {
       "repo": "xsser/agx",
       "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "stars": "760",
+      "stars": "766",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+760 total",
+      "trend": "+766 total",
       "tags": [
         "antigravity",
         "cli",
@@ -80,23 +91,12 @@
       ]
     },
     {
-      "repo": "IA-pour-adultes/ai-best-video-tool",
-      "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-      "stars": "755",
-      "lang": "Other",
-      "license": "Other",
-      "trend": "+755 total",
-      "tags": [
-        "uncensored-ai-image-video-generator"
-      ]
-    },
-    {
       "repo": "ds-kimi/keytremor",
       "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "stars": "734",
+      "stars": "747",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+734 total",
+      "trend": "+747 total",
       "tags": [
         "accelerometer",
         "apple-silicon",
@@ -108,10 +108,10 @@
     {
       "repo": "xuliang2024/lowb",
       "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-      "stars": "559",
+      "stars": "710",
       "lang": "TypeScript",
       "license": "NOASSERTION",
-      "trend": "+559 total",
+      "trend": "+710 total",
       "tags": [
         "ai",
         "ai-agent",
@@ -121,48 +121,48 @@
       ]
     },
     {
-      "repo": "arkanapatrick/AI-Waifu-Generator",
-      "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-      "stars": "502",
+      "repo": "Bndrwe/bob",
+      "desc": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+      "stars": "682",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+502 total",
+      "trend": "+682 total",
       "tags": [
-        "adult-api",
-        "ai-animation-generator",
-        "ai-companion",
-        "ai-image-generator-free",
-        "anime-api"
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools"
       ]
     },
     {
-      "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
-      "desc": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
-      "stars": "500",
-      "lang": "Python",
+      "repo": "rustyardorg/rustyard",
+      "desc": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "stars": "571",
+      "lang": "Rust",
       "license": "MIT",
-      "trend": "+500 total",
+      "trend": "+571 total",
       "tags": [
-        "9anime",
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-generated-futa",
-        "ai-generator-tools"
+        "ai-agents",
+        "app-store",
+        "cli",
+        "cross-platform",
+        "desktop-app"
       ]
     },
     {
-      "repo": "anbianpatrick/AI-Manga-Girl-Generator",
-      "desc": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.com/ss",
-      "stars": "495",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+495 total",
+      "repo": "crispens/fanqiecli",
+      "desc": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+      "stars": "521",
+      "lang": "Shell",
+      "license": "NOASSERTION",
+      "trend": "+521 total",
       "tags": [
-        "ai-chatbot",
-        "ai-chatbots",
-        "ai-gf",
-        "ai-girfriend-call",
-        "ai-roleplay"
+        "agent-skill",
+        "ai-agent",
+        "chinese-novel",
+        "claude-code",
+        "claude-code-skill"
       ]
     }
   ]

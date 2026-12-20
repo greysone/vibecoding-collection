@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-19T16:36:13.295Z",
+  "fetchedAt": "2026-12-20T03:52:37.823Z",
   "repos": [
     {
       "repo": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": "33.0k",
+      "stars": "34.1k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+33.0k total",
+      "trend": "+34.1k total",
       "tags": [
         "ai-agent",
         "claude",
@@ -19,10 +19,10 @@
     {
       "repo": "SirilLM/siri-llm",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "stars": "2.2k",
+      "stars": "2.3k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+2.2k total",
+      "trend": "+2.3k total",
       "tags": []
     },
     {
@@ -41,13 +41,19 @@
       ]
     },
     {
-      "repo": "zhenbai123/GPT-code-video-skills",
-      "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "stars": "1.2k",
+      "repo": "Bndrwe/bob",
+      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "stars": "1.4k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+1.2k total",
-      "tags": []
+      "trend": "+1.4k total",
+      "tags": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools"
+      ]
     },
     {
       "repo": "IA-pour-adultes/ai-best-video-tool",
@@ -63,10 +69,10 @@
     {
       "repo": "huizhi-ai/AI-IAM",
       "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "stars": "818",
+      "stars": "834",
       "lang": "Java",
       "license": "MIT",
-      "trend": "+818 total",
+      "trend": "+834 total",
       "tags": [
         "ai-agent",
         "apisix",
@@ -76,27 +82,12 @@
       ]
     },
     {
-      "repo": "xsser/agx",
-      "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "stars": "766",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+766 total",
-      "tags": [
-        "antigravity",
-        "cli",
-        "gemini",
-        "mcp-server",
-        "subagents"
-      ]
-    },
-    {
       "repo": "ds-kimi/keytremor",
       "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "stars": "747",
+      "stars": "760",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+747 total",
+      "trend": "+760 total",
       "tags": [
         "accelerometer",
         "apple-silicon",
@@ -108,10 +99,10 @@
     {
       "repo": "xuliang2024/lowb",
       "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-      "stars": "710",
+      "stars": "743",
       "lang": "TypeScript",
       "license": "NOASSERTION",
-      "trend": "+710 total",
+      "trend": "+743 total",
       "tags": [
         "ai",
         "ai-agent",
@@ -121,27 +112,12 @@
       ]
     },
     {
-      "repo": "Bndrwe/bob",
-      "desc": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
-      "stars": "682",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+682 total",
-      "tags": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools"
-      ]
-    },
-    {
       "repo": "rustyardorg/rustyard",
       "desc": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-      "stars": "571",
+      "stars": "685",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+571 total",
+      "trend": "+685 total",
       "tags": [
         "ai-agents",
         "app-store",
@@ -151,18 +127,44 @@
       ]
     },
     {
+      "repo": "voyager-so/physika",
+      "desc": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
+      "stars": "536",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+536 total",
+      "tags": [
+        "blender",
+        "blender-addon",
+        "game-development",
+        "gamedev",
+        "jolt-physics"
+      ]
+    },
+    {
       "repo": "crispens/fanqiecli",
       "desc": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
-      "stars": "521",
+      "stars": "534",
       "lang": "Shell",
       "license": "NOASSERTION",
-      "trend": "+521 total",
+      "trend": "+534 total",
       "tags": [
         "agent-skill",
         "ai-agent",
         "chinese-novel",
         "claude-code",
         "claude-code-skill"
+      ]
+    },
+    {
+      "repo": "RitOnchain/awesome-free-fable",
+      "desc": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+      "stars": "517",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+517 total",
+      "tags": [
+        "open-source-ai"
       ]
     }
   ]

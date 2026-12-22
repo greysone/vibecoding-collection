@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-21T20:51:15.218Z",
+  "fetchedAt": "2026-12-22T05:45:26.259Z",
   "repos": [
     {
       "repo": "walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": "38.3k",
+      "stars": "38.9k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+38.3k total",
+      "trend": "+38.9k total",
       "tags": [
         "ai-agent",
         "claude",
@@ -19,10 +19,10 @@
     {
       "repo": "Bndrwe/bob",
       "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
-      "stars": "2.8k",
+      "stars": "2.9k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+2.8k total",
+      "trend": "+2.9k total",
       "tags": [
         "3d",
         "agents",
@@ -43,10 +43,10 @@
     {
       "repo": "julianpatrick73/Anime-AI-Image-Video-Generator",
       "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-      "stars": "2.3k",
+      "stars": "2.2k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+2.3k total",
+      "trend": "+2.2k total",
       "tags": [
         "ai-futa-generator",
         "ai-futanari-generator",
@@ -58,10 +58,10 @@
     {
       "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
       "desc": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
-      "stars": "1.9k",
+      "stars": "1.8k",
       "lang": "Other",
       "license": "Other",
-      "trend": "+1.9k total",
+      "trend": "+1.8k total",
       "tags": [
         "ai-animation-generator",
         "ai-chatbot",
@@ -73,10 +73,10 @@
     {
       "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
       "desc": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
-      "stars": "1.8k",
+      "stars": "1.7k",
       "lang": "Other",
       "license": "Other",
-      "trend": "+1.8k total",
+      "trend": "+1.7k total",
       "tags": [
         "9anime",
         "ai-futa-generator",
@@ -88,10 +88,10 @@
     {
       "repo": "Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "stars": "1.6k",
+      "stars": "1.7k",
       "lang": "TypeScript",
       "license": "NOASSERTION",
-      "trend": "+1.6k total",
+      "trend": "+1.7k total",
       "tags": [
         "ai-agents",
         "cloudflare-pages",
@@ -116,12 +116,27 @@
       ]
     },
     {
+      "repo": "yushu-ing/MacOverseas",
+      "desc": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
+      "stars": "1.3k",
+      "lang": "Swift",
+      "license": "GPL-3.0",
+      "trend": "+1.3k total",
+      "tags": [
+        "appkit",
+        "apple-intelligence",
+        "apple-maps",
+        "apple-news",
+        "apple-silicon"
+      ]
+    },
+    {
       "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
       "desc": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
-      "stars": "1.4k",
+      "stars": "1.3k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+1.4k total",
+      "trend": "+1.3k total",
       "tags": [
         "9anime",
         "ai-futa-generator",
@@ -133,10 +148,10 @@
     {
       "repo": "arkanapatrick/AI-Waifu-Generator",
       "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-      "stars": "1.4k",
+      "stars": "1.3k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+1.4k total",
+      "trend": "+1.3k total",
       "tags": [
         "adult-api",
         "ai-animation-generator",
@@ -146,30 +161,18 @@
       ]
     },
     {
-      "repo": "IA-pour-adultes/ai-best-video-tool",
-      "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-      "stars": "1.2k",
-      "lang": "Other",
-      "license": "Other",
-      "trend": "+1.2k total",
+      "repo": "xuliang2024/lowb",
+      "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "stars": "906",
+      "lang": "TypeScript",
+      "license": "NOASSERTION",
+      "trend": "+906 total",
       "tags": [
-        "ai-image-generator-free",
-        "uncensored-ai-image-video-generator"
-      ]
-    },
-    {
-      "repo": "rustyardorg/rustyard",
-      "desc": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-      "stars": "1.1k",
-      "lang": "Rust",
-      "license": "MIT",
-      "trend": "+1.1k total",
-      "tags": [
-        "ai-agents",
-        "app-store",
-        "cli",
-        "cross-platform",
-        "desktop-app"
+        "ai",
+        "ai-agent",
+        "ai-pricing",
+        "ai-subscription",
+        "api-relay"
       ]
     }
   ]

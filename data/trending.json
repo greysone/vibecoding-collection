@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-23T04:58:53.811Z",
+  "fetchedAt": "2026-12-23T18:43:38.867Z",
   "repos": [
     {
       "repo": "Bndrwe/bob",
       "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "stars": "3.1k",
+      "stars": "3.4k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+3.1k total",
+      "trend": "+3.4k total",
       "tags": [
         "3d",
         "agents",
@@ -19,10 +19,10 @@
     {
       "repo": "SirilLM/siri-llm",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "stars": "2.6k",
+      "stars": "2.7k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+2.6k total",
+      "trend": "+2.7k total",
       "tags": []
     },
     {
@@ -43,10 +43,10 @@
     {
       "repo": "Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "stars": "1.7k",
+      "stars": "1.8k",
       "lang": "TypeScript",
       "license": "NOASSERTION",
-      "trend": "+1.7k total",
+      "trend": "+1.8k total",
       "tags": [
         "ai-agents",
         "cloudflare-pages",
@@ -56,19 +56,13 @@
       ]
     },
     {
-      "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
-      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-      "stars": "1.4k",
-      "lang": "Other",
-      "license": "Other",
-      "trend": "+1.4k total",
-      "tags": [
-        "adult-api",
-        "ai-image-generator-free",
-        "chatbot",
-        "chatbot-development",
-        "chatbots"
-      ]
+      "repo": "PycKamil/skyfall",
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "stars": "1.5k",
+      "lang": "Swift",
+      "license": "MIT",
+      "trend": "+1.5k total",
+      "tags": []
     },
     {
       "repo": "yushu-ing/MacOverseas",
@@ -118,10 +112,10 @@
     {
       "repo": "xuliang2024/lowb",
       "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-      "stars": "1.0k",
+      "stars": "1.1k",
       "lang": "TypeScript",
       "license": "NOASSERTION",
-      "trend": "+1.0k total",
+      "trend": "+1.1k total",
       "tags": [
         "ai",
         "ai-agent",
@@ -133,10 +127,10 @@
     {
       "repo": "huizhi-ai/AI-IAM",
       "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "stars": "808",
+      "stars": "842",
       "lang": "Java",
       "license": "MIT",
-      "trend": "+808 total",
+      "trend": "+842 total",
       "tags": [
         "ai-agent",
         "apisix",
@@ -148,10 +142,10 @@
     {
       "repo": "voyager-so/physika",
       "desc": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
-      "stars": "629",
+      "stars": "641",
       "lang": "C++",
       "license": "NOASSERTION",
-      "trend": "+629 total",
+      "trend": "+641 total",
       "tags": [
         "blender",
         "blender-addon",
@@ -163,10 +157,10 @@
     {
       "repo": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
       "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
-      "stars": "621",
+      "stars": "632",
       "lang": "Other",
       "license": "Other",
-      "trend": "+621 total",
+      "trend": "+632 total",
       "tags": []
     }
   ]

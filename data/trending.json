@@ -1,28 +1,13 @@
 {
-  "fetchedAt": "2026-12-22T18:49:58.937Z",
+  "fetchedAt": "2026-12-23T04:58:53.811Z",
   "repos": [
-    {
-      "repo": "walidboulanouar/freefall",
-      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": "39.9k",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+39.9k total",
-      "tags": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "desktop-agent",
-        "gemini"
-      ]
-    },
     {
       "repo": "Bndrwe/bob",
       "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "stars": "3.0k",
+      "stars": "3.1k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+3.0k total",
+      "trend": "+3.1k total",
       "tags": [
         "3d",
         "agents",
@@ -68,36 +53,6 @@
         "foundation-models",
         "knowledge-base",
         "llm"
-      ]
-    },
-    {
-      "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-      "desc": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
-      "stars": "1.7k",
-      "lang": "Other",
-      "license": "Other",
-      "trend": "+1.7k total",
-      "tags": [
-        "ai-animation-generator",
-        "ai-chatbot",
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-generated-futa"
-      ]
-    },
-    {
-      "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-      "desc": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
-      "stars": "1.7k",
-      "lang": "Other",
-      "license": "Other",
-      "trend": "+1.7k total",
-      "tags": [
-        "9anime",
-        "ai-futa-generator",
-        "ai-girfriend-call",
-        "ai-waifu",
-        "aigirl"
       ]
     },
     {
@@ -174,6 +129,45 @@
         "ai-subscription",
         "api-relay"
       ]
+    },
+    {
+      "repo": "huizhi-ai/AI-IAM",
+      "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "stars": "808",
+      "lang": "Java",
+      "license": "MIT",
+      "trend": "+808 total",
+      "tags": [
+        "ai-agent",
+        "apisix",
+        "iam",
+        "litellm",
+        "mcp"
+      ]
+    },
+    {
+      "repo": "voyager-so/physika",
+      "desc": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
+      "stars": "629",
+      "lang": "C++",
+      "license": "NOASSERTION",
+      "trend": "+629 total",
+      "tags": [
+        "blender",
+        "blender-addon",
+        "game-development",
+        "gamedev",
+        "jolt-physics"
+      ]
+    },
+    {
+      "repo": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
+      "stars": "621",
+      "lang": "Other",
+      "license": "Other",
+      "trend": "+621 total",
+      "tags": []
     }
   ]
 }

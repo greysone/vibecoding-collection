@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-24T05:05:40.936Z",
+  "fetchedAt": "2026-12-24T18:22:10.009Z",
   "repos": [
     {
       "repo": "Bndrwe/bob",
       "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "stars": "3.6k",
+      "stars": "3.8k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+3.6k total",
+      "trend": "+3.8k total",
       "tags": [
         "3d",
         "agents",
@@ -19,10 +19,10 @@
     {
       "repo": "PycKamil/skyfall",
       "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "stars": "2.1k",
+      "stars": "2.5k",
       "lang": "Swift",
       "license": "MIT",
-      "trend": "+2.1k total",
+      "trend": "+2.5k total",
       "tags": []
     },
     {
@@ -41,6 +41,21 @@
       ]
     },
     {
+      "repo": "cvhris144/uncensored-ai-photo-video-generators",
+      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "stars": "1.8k",
+      "lang": "Other",
+      "license": "Other",
+      "trend": "+1.8k total",
+      "tags": [
+        "ai-chatbot",
+        "ai-girlfriend",
+        "ai-girlfriend-chatbot",
+        "chatbots",
+        "uncensored-ai-image-video-generator"
+      ]
+    },
+    {
       "repo": "Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "stars": "1.8k",
@@ -56,12 +71,27 @@
       ]
     },
     {
+      "repo": "khang99kl/ai-pentest",
+      "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "stars": "1.2k",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+1.2k total",
+      "tags": [
+        "ai-pentest",
+        "ai-security",
+        "cli",
+        "owasp",
+        "penetration-testing"
+      ]
+    },
+    {
       "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
       "desc": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
-      "stars": "950",
+      "stars": "949",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+950 total",
+      "trend": "+949 total",
       "tags": [
         "9anime",
         "ai-futa-generator",
@@ -86,21 +116,12 @@
       ]
     },
     {
-      "repo": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-      "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
-      "stars": "632",
-      "lang": "Other",
-      "license": "Other",
-      "trend": "+632 total",
-      "tags": []
-    },
-    {
       "repo": "thom-heinrich/piratecontextprotocol",
-      "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
-      "stars": "551",
+      "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+      "stars": "742",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+551 total",
+      "trend": "+742 total",
       "tags": [
         "agent-to-agent",
         "ai-agents",
@@ -110,58 +131,43 @@
       ]
     },
     {
-      "repo": "challmy/Sharkode",
-      "desc": "用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
-      "stars": "521",
-      "lang": "Swift",
-      "license": "NOASSERTION",
-      "trend": "+521 total",
-      "tags": [
-        "android",
-        "codex",
-        "cursor",
-        "go",
-        "ios"
-      ]
-    },
-    {
-      "repo": "vunokfertoas/artex",
-      "desc": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
-      "stars": "512",
+      "repo": "binkljinokef/hyperframes",
+      "desc": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
+      "stars": "739",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+512 total",
+      "trend": "+739 total",
       "tags": [
-        "ai-pentest",
-        "artex",
-        "autonomous-agents",
-        "docker",
-        "golang"
+        "ai-video",
+        "claude-code",
+        "hyperframes",
+        "typescript",
+        "video-editor"
       ]
     },
     {
-      "repo": "gmidave/ai-motion-studio",
-      "desc": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-      "stars": "506",
-      "lang": "Shell",
-      "license": "NOASSERTION",
-      "trend": "+506 total",
-      "tags": [
-        "ai",
-        "coding-agents",
-        "manim",
-        "motion-graphics",
-        "remotion"
-      ]
-    },
-    {
-      "repo": "context-dot-dev/slopsans",
-      "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "stars": "470",
-      "lang": "Python",
+      "repo": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
+      "stars": "639",
+      "lang": "Other",
       "license": "Other",
-      "trend": "+470 total",
+      "trend": "+639 total",
       "tags": []
+    },
+    {
+      "repo": "erfanzar/inferrax",
+      "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "stars": "636",
+      "lang": "Rust",
+      "license": "MIT",
+      "trend": "+636 total",
+      "tags": [
+        "anthropic-api",
+        "apple-silicon",
+        "inference",
+        "llm",
+        "metal"
+      ]
     }
   ]
 }

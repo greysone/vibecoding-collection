@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-24T18:22:10.009Z",
+  "fetchedAt": "2026-12-25T04:52:38.889Z",
   "repos": [
     {
       "repo": "Bndrwe/bob",
-      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "stars": "3.8k",
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+      "stars": "3.9k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+3.8k total",
+      "trend": "+3.9k total",
       "tags": [
         "3d",
         "agents",
@@ -19,34 +19,28 @@
     {
       "repo": "PycKamil/skyfall",
       "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "stars": "2.5k",
+      "stars": "2.7k",
       "lang": "Swift",
       "license": "MIT",
-      "trend": "+2.5k total",
+      "trend": "+2.7k total",
       "tags": []
     },
     {
-      "repo": "julianpatrick73/Anime-AI-Image-Video-Generator",
-      "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-      "stars": "1.9k",
-      "lang": "Python",
+      "repo": "yetone/alma",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "stars": "2.2k",
+      "lang": "Go",
       "license": "MIT",
-      "trend": "+1.9k total",
-      "tags": [
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-girl",
-        "ai-waifu",
-        "aigirl"
-      ]
+      "trend": "+2.2k total",
+      "tags": []
     },
     {
       "repo": "cvhris144/uncensored-ai-photo-video-generators",
       "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-      "stars": "1.8k",
+      "stars": "2.1k",
       "lang": "Other",
       "license": "Other",
-      "trend": "+1.8k total",
+      "trend": "+2.1k total",
       "tags": [
         "ai-chatbot",
         "ai-girlfriend",
@@ -86,42 +80,27 @@
       ]
     },
     {
-      "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
-      "desc": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
-      "stars": "949",
-      "lang": "Python",
+      "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "desc": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+      "stars": "1.1k",
+      "lang": "TypeScript",
       "license": "MIT",
-      "trend": "+949 total",
+      "trend": "+1.1k total",
       "tags": [
-        "9anime",
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-generated-futa",
-        "ai-generator-tools"
-      ]
-    },
-    {
-      "repo": "arkanapatrick/AI-Waifu-Generator",
-      "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-      "stars": "947",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+947 total",
-      "tags": [
-        "adult-api",
-        "ai-animation-generator",
-        "ai-companion",
-        "ai-image-generator-free",
-        "anime-api"
+        "agent-harness",
+        "agent-orchestration",
+        "ai-agents",
+        "ai-desktop",
+        "ai-plugins"
       ]
     },
     {
       "repo": "thom-heinrich/piratecontextprotocol",
       "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "stars": "742",
+      "stars": "794",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+742 total",
+      "trend": "+794 total",
       "tags": [
         "agent-to-agent",
         "ai-agents",
@@ -131,18 +110,18 @@
       ]
     },
     {
-      "repo": "binkljinokef/hyperframes",
-      "desc": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
-      "stars": "739",
-      "lang": "Python",
-      "license": "NOASSERTION",
-      "trend": "+739 total",
+      "repo": "erfanzar/inferrax",
+      "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "stars": "712",
+      "lang": "Rust",
+      "license": "MIT",
+      "trend": "+712 total",
       "tags": [
-        "ai-video",
-        "claude-code",
-        "hyperframes",
-        "typescript",
-        "video-editor"
+        "anthropic-api",
+        "apple-silicon",
+        "inference",
+        "llm",
+        "metal"
       ]
     },
     {
@@ -155,18 +134,27 @@
       "tags": []
     },
     {
-      "repo": "erfanzar/inferrax",
-      "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": "636",
-      "lang": "Rust",
-      "license": "MIT",
-      "trend": "+636 total",
+      "repo": "context-dot-dev/slopsans",
+      "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+      "stars": "595",
+      "lang": "Python",
+      "license": "Other",
+      "trend": "+595 total",
+      "tags": []
+    },
+    {
+      "repo": "zeeekh35k/deepseek-pojia",
+      "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "stars": "551",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+551 total",
       "tags": [
-        "anthropic-api",
-        "apple-silicon",
-        "inference",
-        "llm",
-        "metal"
+        "ai",
+        "deepseek",
+        "dsh",
+        "jailbreak",
+        "llm"
       ]
     }
   ]

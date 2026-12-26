@@ -1,38 +1,23 @@
 {
-  "fetchedAt": "2026-12-26T04:49:55.653Z",
+  "fetchedAt": "2026-12-26T17:24:22.889Z",
   "repos": [
     {
       "repo": "yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": "5.2k",
+      "stars": "6.1k",
       "lang": "Go",
       "license": "MIT",
-      "trend": "+5.2k total",
+      "trend": "+6.1k total",
       "tags": []
     },
     {
       "repo": "PycKamil/skyfall",
       "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "stars": "2.9k",
+      "stars": "3.0k",
       "lang": "Swift",
       "license": "MIT",
-      "trend": "+2.9k total",
+      "trend": "+3.0k total",
       "tags": []
-    },
-    {
-      "repo": "cvhris144/uncensored-ai-photo-video-generators",
-      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-      "stars": "2.6k",
-      "lang": "Other",
-      "license": "Other",
-      "trend": "+2.6k total",
-      "tags": [
-        "ai-chatbot",
-        "ai-girlfriend",
-        "ai-girlfriend-chatbot",
-        "chatbots",
-        "uncensored-ai-image-video-generator"
-      ]
     },
     {
       "repo": "Sudhendra/pretrain-index",
@@ -47,6 +32,17 @@
         "foundation-models",
         "knowledge-base",
         "llm"
+      ]
+    },
+    {
+      "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "stars": "1.7k",
+      "lang": "Other",
+      "license": "Other",
+      "trend": "+1.7k total",
+      "tags": [
+        "uncensored-ai-image-video-generator"
       ]
     },
     {
@@ -67,10 +63,10 @@
     {
       "repo": "thom-heinrich/piratecontextprotocol",
       "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "stars": "954",
+      "stars": "1.0k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+954 total",
+      "trend": "+1.0k total",
       "tags": [
         "agent-to-agent",
         "ai-agents",
@@ -82,10 +78,10 @@
     {
       "repo": "erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": "803",
+      "stars": "834",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+803 total",
+      "trend": "+834 total",
       "tags": [
         "anthropic-api",
         "apple-silicon",
@@ -112,10 +108,10 @@
     {
       "repo": "zeeekh35k/deepseek-pojia",
       "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "stars": "669",
+      "stars": "685",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+669 total",
+      "trend": "+685 total",
       "tags": [
         "ai",
         "deepseek",
@@ -127,19 +123,19 @@
     {
       "repo": "context-dot-dev/slopsans",
       "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "stars": "651",
+      "stars": "675",
       "lang": "Python",
       "license": "Other",
-      "trend": "+651 total",
+      "trend": "+675 total",
       "tags": []
     },
     {
       "repo": "Abomination81/magic-scraper",
       "desc": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-      "stars": "546",
+      "stars": "585",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+546 total",
+      "trend": "+585 total",
       "tags": [
         "cli",
         "csv",
@@ -151,10 +147,10 @@
     {
       "repo": "Return7-T/hd2d-world-builder",
       "desc": "从一句话到能走的 HD-2D 地图。用 AI 比较布局，试走白模，制作模型与贴图，检查角色通行和镜头效果。",
-      "stars": "434",
+      "stars": "448",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+434 total",
+      "trend": "+448 total",
       "tags": []
     }
   ]

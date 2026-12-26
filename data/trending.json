@@ -1,29 +1,14 @@
 {
-  "fetchedAt": "2026-12-25T18:23:31.414Z",
+  "fetchedAt": "2026-12-26T04:49:55.653Z",
   "repos": [
     {
       "repo": "yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": "4.6k",
+      "stars": "5.2k",
       "lang": "Go",
       "license": "MIT",
-      "trend": "+4.6k total",
+      "trend": "+5.2k total",
       "tags": []
-    },
-    {
-      "repo": "Bndrwe/bob",
-      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-      "stars": "4.0k",
-      "lang": "Python",
-      "license": "MIT",
-      "trend": "+4.0k total",
-      "tags": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools"
-      ]
     },
     {
       "repo": "PycKamil/skyfall",
@@ -37,10 +22,10 @@
     {
       "repo": "cvhris144/uncensored-ai-photo-video-generators",
       "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-      "stars": "2.5k",
+      "stars": "2.6k",
       "lang": "Other",
       "license": "Other",
-      "trend": "+2.5k total",
+      "trend": "+2.6k total",
       "tags": [
         "ai-chatbot",
         "ai-girlfriend",
@@ -82,10 +67,10 @@
     {
       "repo": "thom-heinrich/piratecontextprotocol",
       "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "stars": "864",
+      "stars": "954",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+864 total",
+      "trend": "+954 total",
       "tags": [
         "agent-to-agent",
         "ai-agents",
@@ -97,10 +82,10 @@
     {
       "repo": "erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": "784",
+      "stars": "803",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+784 total",
+      "trend": "+803 total",
       "tags": [
         "anthropic-api",
         "apple-silicon",
@@ -112,10 +97,10 @@
     {
       "repo": "ConnorAILaurent/PawMuse",
       "desc": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
-      "stars": "688",
+      "stars": "802",
       "lang": "Other",
       "license": "NOASSERTION",
-      "trend": "+688 total",
+      "trend": "+802 total",
       "tags": [
         "3d-pet",
         "ai-agent",
@@ -125,30 +110,12 @@
       ]
     },
     {
-      "repo": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-      "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
-      "stars": "642",
-      "lang": "Other",
-      "license": "Other",
-      "trend": "+642 total",
-      "tags": []
-    },
-    {
-      "repo": "context-dot-dev/slopsans",
-      "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "stars": "633",
-      "lang": "Python",
-      "license": "Other",
-      "trend": "+633 total",
-      "tags": []
-    },
-    {
       "repo": "zeeekh35k/deepseek-pojia",
       "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "stars": "565",
+      "stars": "669",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+565 total",
+      "trend": "+669 total",
       "tags": [
         "ai",
         "deepseek",
@@ -156,6 +123,39 @@
         "jailbreak",
         "llm"
       ]
+    },
+    {
+      "repo": "context-dot-dev/slopsans",
+      "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+      "stars": "651",
+      "lang": "Python",
+      "license": "Other",
+      "trend": "+651 total",
+      "tags": []
+    },
+    {
+      "repo": "Abomination81/magic-scraper",
+      "desc": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+      "stars": "546",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+546 total",
+      "tags": [
+        "cli",
+        "csv",
+        "data-extraction",
+        "json",
+        "mcp-server"
+      ]
+    },
+    {
+      "repo": "Return7-T/hd2d-world-builder",
+      "desc": "从一句话到能走的 HD-2D 地图。用 AI 比较布局，试走白模，制作模型与贴图，检查角色通行和镜头效果。",
+      "stars": "434",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "trend": "+434 total",
+      "tags": []
     }
   ]
 }

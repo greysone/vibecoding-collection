@@ -1,35 +1,57 @@
 {
-  "fetchedAt": "2026-12-27T04:37:54.387Z",
+  "fetchedAt": "2026-12-27T17:49:44.642Z",
   "repos": [
     {
       "repo": "yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": "6.2k",
+      "stars": "6.7k",
       "lang": "Go",
       "license": "MIT",
-      "trend": "+6.2k total",
+      "trend": "+6.7k total",
       "tags": []
     },
     {
       "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
       "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-      "stars": "2.2k",
+      "stars": "2.8k",
       "lang": "Other",
       "license": "Other",
-      "trend": "+2.2k total",
+      "trend": "+2.8k total",
       "tags": [
+        "ai-image-generator-free",
+        "ai-image-generator-online",
+        "ai-image-generator-pc",
         "uncensored-ai-image-video-generator"
       ]
     },
     {
       "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
       "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-      "stars": "1.4k",
+      "stars": "2.4k",
       "lang": "Other",
       "license": "Other",
-      "trend": "+1.4k total",
+      "trend": "+2.4k total",
       "tags": [
-        "uncensored-ai-image-video-generator"
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-image-generator-free"
+      ]
+    },
+    {
+      "repo": "superdesk-one/superdesk",
+      "desc": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+      "stars": "1.8k",
+      "lang": "Other",
+      "license": "Other",
+      "trend": "+1.8k total",
+      "tags": [
+        "ai-agents",
+        "aster",
+        "binance",
+        "bybit",
+        "coingecko"
       ]
     },
     {
@@ -50,10 +72,10 @@
     {
       "repo": "thom-heinrich/piratecontextprotocol",
       "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "stars": "1.1k",
+      "stars": "1.2k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+1.1k total",
+      "trend": "+1.2k total",
       "tags": [
         "agent-to-agent",
         "ai-agents",
@@ -65,10 +87,10 @@
     {
       "repo": "erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": "861",
+      "stars": "925",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+861 total",
+      "trend": "+925 total",
       "tags": [
         "anthropic-api",
         "apple-silicon",
@@ -78,36 +100,21 @@
       ]
     },
     {
-      "repo": "ConnorAILaurent/PawMuse",
-      "desc": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
-      "stars": "802",
-      "lang": "Other",
-      "license": "NOASSERTION",
-      "trend": "+802 total",
-      "tags": [
-        "3d-pet",
-        "ai-agent",
-        "ai-desktop-pet",
-        "desktop-companion",
-        "indie-app"
-      ]
-    },
-    {
       "repo": "context-dot-dev/slopsans",
       "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "stars": "690",
+      "stars": "710",
       "lang": "Python",
       "license": "Other",
-      "trend": "+690 total",
+      "trend": "+710 total",
       "tags": []
     },
     {
       "repo": "zeeekh35k/deepseek-pojia",
       "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "stars": "687",
+      "stars": "690",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+687 total",
+      "trend": "+690 total",
       "tags": [
         "ai",
         "deepseek",
@@ -119,10 +126,10 @@
     {
       "repo": "Abomination81/magic-scraper",
       "desc": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-      "stars": "593",
+      "stars": "598",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+593 total",
+      "trend": "+598 total",
       "tags": [
         "cli",
         "csv",
@@ -132,21 +139,12 @@
       ]
     },
     {
-      "repo": "Return7-T/hd2d-world-builder",
-      "desc": "从一句话到能走的 HD-2D 地图。用 AI 比较布局，试走白模，制作模型与贴图，检查角色通行和镜头效果。",
-      "stars": "453",
-      "lang": "JavaScript",
-      "license": "MIT",
-      "trend": "+453 total",
-      "tags": []
-    },
-    {
       "repo": "cscsearching/ai-api-price-calculator",
       "desc": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。",
-      "stars": "449",
+      "stars": "480",
       "lang": "JavaScript",
       "license": "Other",
-      "trend": "+449 total",
+      "trend": "+480 total",
       "tags": [
         "ai-api",
         "api-price-comparison",
@@ -154,6 +152,15 @@
         "api-proxy",
         "api-ranking"
       ]
+    },
+    {
+      "repo": "Return7-T/hd2d-world-builder",
+      "desc": "从一句话到能走的 HD-2D 地图。用 AI 比较布局，试走白模，制作模型与贴图，检查角色通行和镜头效果。",
+      "stars": "480",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "trend": "+480 total",
+      "tags": []
     }
   ]
 }

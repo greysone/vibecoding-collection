@@ -1,28 +1,14 @@
 {
-  "fetchedAt": "2026-12-28T05:00:00.699Z",
+  "fetchedAt": "2026-12-28T22:01:20.964Z",
   "repos": [
     {
       "repo": "yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": "7.2k",
+      "stars": "7.7k",
       "lang": "Go",
       "license": "MIT",
-      "trend": "+7.2k total",
+      "trend": "+7.7k total",
       "tags": []
-    },
-    {
-      "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-      "stars": "3.0k",
-      "lang": "Other",
-      "license": "Other",
-      "trend": "+3.0k total",
-      "tags": [
-        "ai-image-generator-free",
-        "ai-image-generator-online",
-        "ai-image-generator-pc",
-        "uncensored-ai-image-video-generator"
-      ]
     },
     {
       "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
@@ -57,10 +43,10 @@
     {
       "repo": "erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": "980",
+      "stars": "1.0k",
       "lang": "Rust",
       "license": "MIT",
-      "trend": "+980 total",
+      "trend": "+1.0k total",
       "tags": [
         "anthropic-api",
         "apple-silicon",
@@ -72,10 +58,10 @@
     {
       "repo": "zeeekh35k/deepseek-pojia",
       "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "stars": "752",
+      "stars": "957",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+752 total",
+      "trend": "+957 total",
       "tags": [
         "ai",
         "deepseek",
@@ -85,21 +71,12 @@
       ]
     },
     {
-      "repo": "context-dot-dev/slopsans",
-      "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "stars": "724",
-      "lang": "Python",
-      "license": "Other",
-      "trend": "+724 total",
-      "tags": []
-    },
-    {
       "repo": "AgentlyLabs/OpenFactory",
       "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-      "stars": "655",
+      "stars": "919",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+655 total",
+      "trend": "+919 total",
       "tags": [
         "agents-md",
         "claude-code",
@@ -109,12 +86,51 @@
       ]
     },
     {
+      "repo": "context-dot-dev/slopsans",
+      "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+      "stars": "763",
+      "lang": "Python",
+      "license": "Other",
+      "trend": "+763 total",
+      "tags": []
+    },
+    {
+      "repo": "oy-ai/konyok",
+      "desc": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+      "stars": "714",
+      "lang": "Rust",
+      "license": "Apache-2.0",
+      "trend": "+714 total",
+      "tags": [
+        "ai",
+        "apple-silicon",
+        "continuous-batching",
+        "cubecl",
+        "gguf"
+      ]
+    },
+    {
+      "repo": "sherwinvishesh/bungee",
+      "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "stars": "688",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "trend": "+688 total",
+      "tags": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "automation"
+      ]
+    },
+    {
       "repo": "Abomination81/magic-scraper",
       "desc": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-      "stars": "603",
+      "stars": "615",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+603 total",
+      "trend": "+615 total",
       "tags": [
         "cli",
         "csv",
@@ -126,10 +142,10 @@
     {
       "repo": "cscsearching/ai-api-price-calculator",
       "desc": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。",
-      "stars": "559",
+      "stars": "585",
       "lang": "JavaScript",
       "license": "Other",
-      "trend": "+559 total",
+      "trend": "+585 total",
       "tags": [
         "ai-api",
         "api-price-comparison",
@@ -139,33 +155,18 @@
       ]
     },
     {
-      "repo": "realMatthewhsu/folkbench-mcp",
-      "desc": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
-      "stars": "517",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+517 total",
-      "tags": [
-        "agent-skills",
-        "ai-api",
-        "api-pricing",
-        "api-relay",
-        "claude-api"
-      ]
-    },
-    {
-      "repo": "polat-yasir/vercel-ai-sdk",
-      "desc": "Vercel's AI SDK is a TypeScript toolkit for building AI applications, with streaming model responses and provider-agnostic APIs that deploy naturally to Windows-based workflows.",
-      "stars": "451",
-      "lang": "Rust",
+      "repo": "hawerjamon/gpt-pojia",
+      "desc": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "stars": "583",
+      "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+451 total",
+      "trend": "+583 total",
       "tags": [
-        "agents",
-        "beginner-vercel-ai-sdk",
-        "gemini",
-        "generative-ui",
-        "sdk"
+        "ai",
+        "gpt",
+        "jailbreak",
+        "llm",
+        "prompt"
       ]
     }
   ]

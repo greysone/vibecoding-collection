@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2026-12-29T06:07:49.154Z",
+  "fetchedAt": "2026-12-29T19:40:04.889Z",
   "repos": [
     {
       "repo": "yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": "7.8k",
+      "stars": "8.0k",
       "lang": "Go",
       "license": "MIT",
-      "trend": "+7.8k total",
+      "trend": "+8.0k total",
       "tags": []
     },
     {
       "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
       "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-      "stars": "2.9k",
+      "stars": "3.5k",
       "lang": "Other",
       "license": "Other",
-      "trend": "+2.9k total",
+      "trend": "+3.5k total",
       "tags": [
         "ai-chatbot",
         "ai-futa-generator",
@@ -26,18 +26,48 @@
       ]
     },
     {
+      "repo": "andrew-babo/gflow4ai",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "stars": "2.1k",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "trend": "+2.1k total",
+      "tags": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app"
+      ]
+    },
+    {
       "repo": "khang99kl/ai-pentest",
       "desc": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
-      "stars": "1.2k",
+      "stars": "1.3k",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+1.2k total",
+      "trend": "+1.3k total",
       "tags": [
         "ai-pentest",
         "ai-security",
         "cli",
         "owasp",
         "penetration-testing"
+      ]
+    },
+    {
+      "repo": "AgentlyLabs/OpenFactory",
+      "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "stars": "1.1k",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "trend": "+1.1k total",
+      "tags": [
+        "agents-md",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "software-factory"
       ]
     },
     {
@@ -53,21 +83,6 @@
         "inference",
         "llm",
         "metal"
-      ]
-    },
-    {
-      "repo": "AgentlyLabs/OpenFactory",
-      "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-      "stars": "974",
-      "lang": "JavaScript",
-      "license": "MIT",
-      "trend": "+974 total",
-      "tags": [
-        "agents-md",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "software-factory"
       ]
     },
     {
@@ -88,10 +103,10 @@
     {
       "repo": "oy-ai/konyok",
       "desc": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
-      "stars": "779",
+      "stars": "803",
       "lang": "Rust",
       "license": "Apache-2.0",
-      "trend": "+779 total",
+      "trend": "+803 total",
       "tags": [
         "ai",
         "apple-silicon",
@@ -103,34 +118,19 @@
     {
       "repo": "context-dot-dev/slopsans",
       "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "stars": "777",
+      "stars": "791",
       "lang": "Python",
       "license": "Other",
-      "trend": "+777 total",
+      "trend": "+791 total",
       "tags": []
-    },
-    {
-      "repo": "sherwinvishesh/bungee",
-      "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-      "stars": "695",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+695 total",
-      "tags": [
-        "accessibility",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "automation"
-      ]
     },
     {
       "repo": "realMatthewhsu/folkbench-mcp",
       "desc": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
-      "stars": "685",
+      "stars": "767",
       "lang": "TypeScript",
       "license": "Apache-2.0",
-      "trend": "+685 total",
+      "trend": "+767 total",
       "tags": [
         "agent-skills",
         "ai-api",
@@ -140,33 +140,33 @@
       ]
     },
     {
+      "repo": "sherwinvishesh/bungee",
+      "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "stars": "707",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "trend": "+707 total",
+      "tags": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "automation"
+      ]
+    },
+    {
       "repo": "Abomination81/magic-scraper",
       "desc": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-      "stars": "618",
+      "stars": "626",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+618 total",
+      "trend": "+626 total",
       "tags": [
         "cli",
         "csv",
         "data-extraction",
         "json",
         "mcp-server"
-      ]
-    },
-    {
-      "repo": "cscsearching/ai-api-price-calculator",
-      "desc": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。",
-      "stars": "585",
-      "lang": "JavaScript",
-      "license": "Other",
-      "trend": "+585 total",
-      "tags": [
-        "ai-api",
-        "api-price-comparison",
-        "api-pricing",
-        "api-proxy",
-        "api-ranking"
       ]
     }
   ]

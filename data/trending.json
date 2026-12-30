@@ -1,29 +1,14 @@
 {
-  "fetchedAt": "2026-12-29T19:40:04.889Z",
+  "fetchedAt": "2026-12-30T05:13:01.273Z",
   "repos": [
     {
       "repo": "yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": "8.0k",
+      "stars": "8.1k",
       "lang": "Go",
       "license": "MIT",
-      "trend": "+8.0k total",
+      "trend": "+8.1k total",
       "tags": []
-    },
-    {
-      "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
-      "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-      "stars": "3.5k",
-      "lang": "Other",
-      "license": "Other",
-      "trend": "+3.5k total",
-      "tags": [
-        "ai-chatbot",
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-generated-futa",
-        "ai-image-generator-free"
-      ]
     },
     {
       "repo": "andrew-babo/gflow4ai",
@@ -41,27 +26,12 @@
       ]
     },
     {
-      "repo": "khang99kl/ai-pentest",
-      "desc": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
-      "stars": "1.3k",
-      "lang": "Python",
-      "license": "NOASSERTION",
-      "trend": "+1.3k total",
-      "tags": [
-        "ai-pentest",
-        "ai-security",
-        "cli",
-        "owasp",
-        "penetration-testing"
-      ]
-    },
-    {
       "repo": "AgentlyLabs/OpenFactory",
       "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-      "stars": "1.1k",
+      "stars": "1.2k",
       "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+1.1k total",
+      "trend": "+1.2k total",
       "tags": [
         "agents-md",
         "claude-code",
@@ -71,27 +41,12 @@
       ]
     },
     {
-      "repo": "erfanzar/inferrax",
-      "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "stars": "1.1k",
-      "lang": "Rust",
-      "license": "MIT",
-      "trend": "+1.1k total",
-      "tags": [
-        "anthropic-api",
-        "apple-silicon",
-        "inference",
-        "llm",
-        "metal"
-      ]
-    },
-    {
       "repo": "zeeekh35k/deepseek-pojia",
       "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "stars": "961",
+      "stars": "964",
       "lang": "Python",
       "license": "NOASSERTION",
-      "trend": "+961 total",
+      "trend": "+964 total",
       "tags": [
         "ai",
         "deepseek",
@@ -101,51 +56,12 @@
       ]
     },
     {
-      "repo": "oy-ai/konyok",
-      "desc": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
-      "stars": "803",
-      "lang": "Rust",
-      "license": "Apache-2.0",
-      "trend": "+803 total",
-      "tags": [
-        "ai",
-        "apple-silicon",
-        "continuous-batching",
-        "cubecl",
-        "gguf"
-      ]
-    },
-    {
-      "repo": "context-dot-dev/slopsans",
-      "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "stars": "791",
-      "lang": "Python",
-      "license": "Other",
-      "trend": "+791 total",
-      "tags": []
-    },
-    {
-      "repo": "realMatthewhsu/folkbench-mcp",
-      "desc": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
-      "stars": "767",
-      "lang": "TypeScript",
-      "license": "Apache-2.0",
-      "trend": "+767 total",
-      "tags": [
-        "agent-skills",
-        "ai-api",
-        "api-pricing",
-        "api-relay",
-        "claude-api"
-      ]
-    },
-    {
       "repo": "sherwinvishesh/bungee",
       "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-      "stars": "707",
+      "stars": "743",
       "lang": "TypeScript",
       "license": "Apache-2.0",
-      "trend": "+707 total",
+      "trend": "+743 total",
       "tags": [
         "accessibility",
         "ai-agent",
@@ -167,6 +83,96 @@
         "data-extraction",
         "json",
         "mcp-server"
+      ]
+    },
+    {
+      "repo": "hawerjamon/gpt-pojia",
+      "desc": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "stars": "582",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+582 total",
+      "tags": [
+        "ai",
+        "gpt",
+        "jailbreak",
+        "llm",
+        "prompt"
+      ]
+    },
+    {
+      "repo": "Motionsites-AI/cinematic-scroll",
+      "desc": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+      "stars": "520",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "trend": "+520 total",
+      "tags": [
+        "agent-skill",
+        "cinematic",
+        "claude-code",
+        "claude-skill",
+        "html"
+      ]
+    },
+    {
+      "repo": "paipiange2/easygame",
+      "desc": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
+      "stars": "476",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "trend": "+476 total",
+      "tags": [
+        "agent-skill",
+        "ai-agent",
+        "bilibili",
+        "claude-code",
+        "codex"
+      ]
+    },
+    {
+      "repo": "joranemla/dsh-pojia",
+      "desc": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。",
+      "stars": "463",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "trend": "+463 total",
+      "tags": [
+        "ai",
+        "deepseek-harness",
+        "dsh",
+        "jailbreak",
+        "plugin"
+      ]
+    },
+    {
+      "repo": "garycaogan/gary-hometown-3d",
+      "desc": "江南老家：46 秒一镜到底的老屋小院，全是 Blender 渲的；还有一套照着 AI 视频把里面的地方建成三维的做法。场景代码、镜头、调色、声音、导出 glTF 和云渲染指引都在里面",
+      "stars": "458",
+      "lang": "Python",
+      "license": "MIT",
+      "trend": "+458 total",
+      "tags": [
+        "blender",
+        "claude",
+        "cloud-rendering",
+        "cycles",
+        "procedural"
+      ]
+    },
+    {
+      "repo": "Albert-Weasker/awesome-geo-benchmarks",
+      "desc": "Open AI visibility benchmark dataset: 85 SaaS & AI brands, 2,377 ChatGPT/Perplexity answers, 15,720 cited URLs (JSON/CSV) + Open-Source & Commercial GEO Tools Comparison (NiubiGEO, Elmo, Profound, Peec AI, Otterly.AI).",
+      "stars": "443",
+      "lang": "Other",
+      "license": "NOASSERTION",
+      "trend": "+443 total",
+      "tags": [
+        "aeo",
+        "ai-search",
+        "ai-visibility",
+        "benchmarks",
+        "chatgpt-seo"
       ]
     }
   ]

@@ -1,19 +1,34 @@
 {
-  "fetchedAt": "2027-01-01T19:30:24.738Z",
+  "fetchedAt": "2027-01-02T05:02:43.498Z",
   "repos": [
     {
       "repo": "DeadInternetStudios/wet-pixels",
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-      "stars": "5.1k",
+      "stars": "5.4k",
       "lang": "Python",
       "license": "MIT",
-      "trend": "+5.1k total",
+      "trend": "+5.4k total",
       "tags": [
         "2d-graphics",
         "agent-skills",
         "ai-agents",
         "aseprite",
         "claude-code"
+      ]
+    },
+    {
+      "repo": "colombo-77/Trapman",
+      "desc": "Endless honeypot maze for AI attack agents",
+      "stars": "2.6k",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "trend": "+2.6k total",
+      "tags": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception"
       ]
     },
     {
@@ -32,27 +47,12 @@
       ]
     },
     {
-      "repo": "colombo-77/Trapman",
-      "desc": "Endless honeypot maze for AI attack agents",
-      "stars": "2.1k",
-      "lang": "JavaScript",
-      "license": "Apache-2.0",
-      "trend": "+2.1k total",
-      "tags": [
-        "ai-agents",
-        "ai-security",
-        "cyber-deception",
-        "cybersecurity",
-        "deception"
-      ]
-    },
-    {
       "repo": "destacalestari56/wan-motion-review",
       "desc": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
-      "stars": "978",
+      "stars": "979",
       "lang": "Other",
       "license": "Other",
-      "trend": "+978 total",
+      "trend": "+979 total",
       "tags": [
         "image-to-video",
         "text-to-video-generation",
@@ -79,49 +79,19 @@
     {
       "repo": "toyxyz/Anime-Character-AI-Guide",
       "desc": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
-      "stars": "744",
+      "stars": "856",
       "lang": "HTML",
       "license": "MIT",
-      "trend": "+744 total",
+      "trend": "+856 total",
       "tags": []
-    },
-    {
-      "repo": "Motionsites-AI/cinematic-scroll",
-      "desc": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
-      "stars": "713",
-      "lang": "JavaScript",
-      "license": "MIT",
-      "trend": "+713 total",
-      "tags": [
-        "agent-skill",
-        "cinematic",
-        "claude-code",
-        "claude-skill",
-        "html"
-      ]
-    },
-    {
-      "repo": "paipiange2/easygame",
-      "desc": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
-      "stars": "590",
-      "lang": "JavaScript",
-      "license": "MIT",
-      "trend": "+590 total",
-      "tags": [
-        "agent-skill",
-        "ai-agent",
-        "bilibili",
-        "claude-code",
-        "codex"
-      ]
     },
     {
       "repo": "abedelez/assemblium",
       "desc": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
-      "stars": "585",
+      "stars": "602",
       "lang": "Assembly",
       "license": "MIT",
-      "trend": "+585 total",
+      "trend": "+602 total",
       "tags": [
         "assembly",
         "browser-engine",
@@ -131,27 +101,27 @@
       ]
     },
     {
-      "repo": "wellmade-play/deepseek-jailbreak-proxy",
-      "desc": " Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
-      "stars": "529",
-      "lang": "Python",
+      "repo": "paipiange2/easygame",
+      "desc": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
+      "stars": "594",
+      "lang": "JavaScript",
       "license": "MIT",
-      "trend": "+529 total",
+      "trend": "+594 total",
       "tags": [
-        "deepseek",
-        "jailbreak",
-        "llm",
-        "openai-compatible",
-        "opencode"
+        "agent-skill",
+        "ai-agent",
+        "bilibili",
+        "claude-code",
+        "codex"
       ]
     },
     {
       "repo": "lusor-ai/blood-phone",
       "desc": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
-      "stars": "523",
+      "stars": "569",
       "lang": "Shell",
       "license": "MIT",
-      "trend": "+523 total",
+      "trend": "+569 total",
       "tags": [
         "adb",
         "ai-agent",
@@ -161,12 +131,27 @@
       ]
     },
     {
+      "repo": "marcohildebrandmh-ops/booca-all-sports",
+      "desc": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read DISCLAIMER.md.",
+      "stars": "566",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "trend": "+566 total",
+      "tags": [
+        "3d",
+        "anatomy",
+        "animation",
+        "biomechanics",
+        "claude-code"
+      ]
+    },
+    {
       "repo": "alesha-pro/Tundra",
       "desc": "Ampere-first LLM inference engine.",
-      "stars": "502",
+      "stars": "531",
       "lang": "C++",
       "license": "MIT",
-      "trend": "+502 total",
+      "trend": "+531 total",
       "tags": [
         "ampere",
         "cuda",
@@ -174,6 +159,15 @@
         "inference",
         "llm"
       ]
+    },
+    {
+      "repo": "tuzuminami/symplect3d",
+      "desc": "CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust (portable CPU + vendor-neutral wgpu), with AI-first architecture and documentation.",
+      "stars": "502",
+      "lang": "Rust",
+      "license": "MIT",
+      "trend": "+502 total",
+      "tags": []
     }
   ]
 }
